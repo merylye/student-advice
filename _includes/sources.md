@@ -1,10 +1,10 @@
 ### Credits
 
-This site draws on:
+This site draws from:
 
-- [awesome-phd-advice](https://github.com/pliang279/awesome-phd-advice), Paul Liang's compilation of PhD advice, which supplied many of the links in the library.
-- The Process & Theory seminar for first-year PhD students in CMU's Human-Computer Interaction Institute.
-- Talks from the CMU Societal Computing practicum.
+- [awesome-phd-advice](https://github.com/pliang279/awesome-phd-advice), Paul Liang's compilation of PhD advice.
+- The Process & Theory seminar for first-year PhD students in CMU's HCII.
+- The CMU Societal Computing practicum.
 - The many people whose blog posts, guides, and memoirs are linked throughout.
 
 ### Suggest a link
