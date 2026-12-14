@@ -29,6 +29,12 @@ More on expectations:
 List the experiences you want during your PhD: a project sequence, technical and research skills, reviewing papers, mentoring junior researchers, teaching, a doctoral consortium, a systematic literature review, giving talks, meeting faculty, and an outside hobby. Revisit it each year with your advisor. Start from this [PhD Curriculum (aka Bucket List) template]({{ '/assets/files/phd-curriculum-template.docx' | relative_url }}).
 </div>
 
+<div class="exercise" markdown="1">
+### Exercise: set your first-semester goals
+
+Write a short note on your goals for your first semester, and make each one checkable. For example, write "have the methodology of my first study outlined" instead of "get research done" ([Das](https://spud.gitbook.io/onboarding/week-1/two-daily-habits-to-start-now)).
+</div>
+
 ## Meetings and staying in touch
 
 - **Treat meetings as help-seeking, not tests.** Presenting your week as positively as possible and hiding what you couldn't do leaves you struggling silently with the same problems. Bring the problems and questions you need help with, including soft skills like time management, losing motivation, or managing undergraduate RAs.
@@ -58,6 +64,7 @@ List the experiences you want during your PhD: a project sequence, technical and
 - **Keep it professional.** Leave personal matters mostly out of the relationship ([APA, Dear Advisee](https://www.apa.org/monitor/2012/07-08/advisee)), and as a funded RA, expect to deliver results ([Azuma](https://www.cs.unc.edu/~azuma/hitch4.html)).
 - **Choose your committee carefully and listen to it.** Avoid members who are in conflict with your advisor ([APA, Dear Advisee](https://www.apa.org/monitor/2012/07-08/advisee)), and keep them informed, since they remember the advice they gave ([Might](https://matt.might.net/articles/ways-to-fail-a-phd/)).
 - **Be good to staff and peers.** Department staff can help with pay, equipment, and paperwork ([APA, Dear Advisee](https://www.apa.org/monitor/2012/07-08/advisee)). Peers can give feedback on papers and tips on working with particular faculty ([Rexford](https://blog.citp.princeton.edu/2010/09/27/advice-new-graduate-students/)).
+- **When you supervise students, meet regularly and step back.** Regular meetings with the undergrads and master's students you supervise shape a week of their work and train them to work independently. Hovering over their work leaves them needing your constant attention ([Das](https://spud.gitbook.io/onboarding/week-4/managing-undergraduates-and-masters-students)).
 
 ## Asking for recommendation letters
 

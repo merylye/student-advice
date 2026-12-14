@@ -24,6 +24,7 @@ topic: research
 - **Look where others aren't.** Be wary of crowded, fashionable subfields, and look for confused areas that may hide a simplifying idea ([Nielsen](https://web.archive.org/web/20260824165302/https://michaelnielsen.org/blog/principles-of-effective-research/); [Kung](https://www.eecs.harvard.edu/htk/phdadvice/)).
 - **Don't clout chase** or pursue projects with a mindset of doing it before someone else does. High quality research takes time. Aim for work that would still be insightful decades from now.
 - **Keep a running list of big problems.** Hold 10 to 20 important problems in mind and set aside regular time to think about them ([Hamming](https://www.cs.princeton.edu/~jrex/teaching/spring2005/fft/hamming.html); [Nielsen](https://web.archive.org/web/20260824165302/https://michaelnielsen.org/blog/principles-of-effective-research/)).
+- **Brainstorm every day.** Set aside 15 to 20 minutes daily. Most of your ideas will be average, so the reliable way to find a good one is to generate many and learn which to throw away. Don't judge ideas too early, and keep a journal of ones you can't pursue yet ([Das](https://sauvik-das.medium.com/always-be-epic-97bf5dcd8ba5); [Das, onboarding](https://spud.gitbook.io/onboarding/week-1/two-daily-habits-to-start-now)).
 - **How ambitious to be early on?** There's mixed advice.
   - [Nielsen](https://web.archive.org/web/20260824165302/https://michaelnielsen.org/blog/principles-of-effective-research/) advises beginners to work mainly on tractable problems.
   - [Kung](https://www.eecs.harvard.edu/htk/phdadvice/) warns against goals too big to finish.
@@ -44,6 +45,7 @@ S. Keshav's [three-pass method](https://web.stanford.edu/class/ee384m/Handouts/H
 
 More advice on reading:
 
+- **Ask your advisor for a starter reading list** of core papers in your area and your methods, and work through it in your first month or so. Reading early keeps you from spending a year on a project and then learning from a reviewer that it has been done ([Das](https://spud.gitbook.io/onboarding/resources/starter-reading-list)).
 - **Write as you read.** Take margin notes, restate ideas in your own words for your future self, and record questions, assumptions, and ideas for future work ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html); [Kung](https://www.eecs.harvard.edu/htk/phdadvice/)).
 - **Keep a searchable record of what you read**, such as a notes file with a citation at the top of each entry, or a spreadsheet with one row per source and columns for conclusions and your reactions ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html); [A Lawn Unto Herself](https://alawuntoherself.com/2016/05/20/how-i-use-excel-to-manage-my-literature-review/)). It should support synthesis, not only storage. Write down each paper's key contribution to you, and share the list (with your keywords) with your advisor so they can spot blind spots.
 - **Read creatively as well as critically.** Ask what is good in a paper, where else it could apply, and what you would do next. Judging why papers are good or bad builds your own taste ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html); [Qian](https://medium.com/digital-diplomacy/how-to-look-for-ideas-in-computer-science-research-7a3fa6f4696f)).
@@ -123,6 +125,12 @@ The Heilmeier Catechism asks similar questions: What are you trying to do, with 
 Set a timer and write ten research questions about your area, one per minute. Don't judge them as you go. Afterward, pick the two most promising and check each against the questions above.
 </div>
 
+<div class="exercise" markdown="1">
+### Exercise: plan backward from the paper
+
+Imagine it's a year from now and you're writing the paper on your first project. What is it about, and what contribution does it make? List the steps that contribution requires, such as a system to build or a study to run. Then list what each of those steps requires, and keep going until you reach steps you can start today ([Das](https://spud.gitbook.io/onboarding/week-4/backprop)).
+</div>
+
 ## Designing studies
 
 - **Let the question choose the method.** Comparisons call for controlled designs, while questions about barriers call for qualitative work ([Ko](https://faculty.washington.edu/ajko/papers/Ko2019StudyDesign.pdf)).
@@ -156,6 +164,7 @@ A paper can make more than one contribution, but name the primary one. Artifact 
 ## Habits of effective researchers
 
 - **Seek feedback and critics.** Hold project reviews with outsiders and avoid working in isolation ([Patterson](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf); [Kung](https://www.eecs.harvard.edu/htk/phdadvice/)).
+- **Give real feedback on others' early ideas.** If you have concerns about a labmate's idea, say so and explain how it could be better. Agreeing with everything helps no one ([Das](https://sauvik-das.medium.com/always-be-epic-97bf5dcd8ba5)).
 - **Surround yourself with stimulating people.** Talk regularly with labmates, attend reading groups, and start one if none exists ([Hamming](https://www.cs.princeton.edu/~jrex/teaching/spring2005/fft/hamming.html); [Nielsen](https://web.archive.org/web/20260824165302/https://michaelnielsen.org/blog/principles-of-effective-research/)).
 - **Write down a vision and build distinctive skills.** Decide what kind of researcher you want to become and build a combination of abilities few others have ([Nielsen](https://web.archive.org/web/20260824165302/https://michaelnielsen.org/blog/principles-of-effective-research/)).
 - **Handling conflict.** Hamming advises picking your battles and presenting accomplished facts instead of asking permission. Nielsen advises addressing conflicts directly and early, after preparing for the conversation.
