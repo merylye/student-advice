@@ -25,7 +25,7 @@ topic: time-wellbeing
 ## Habits and productivity
 
 - **Make the productive choice the easy one.** Set up your workspace and devices so working is the easiest option. Work on campus, block distracting sites, and keep reminders where your triggers happen ([Might](https://matt.might.net/articles/productivity-tips-hints-hacks-tricks-for-grad-students-academics/); [Might](https://matt.might.net/articles/how-to-change-your-behavior/)). Make your most frequent tasks the fastest ones ([Might](https://matt.might.net/articles/console-hacks-exploiting-frequency/)).
-- **Measure before you change.** Track a habit (when, where, with whom, what emotion) before trying to change it ([Might](https://matt.might.net/articles/how-to-change-your-behavior/)). Do a time audit if your priorities seem off ([Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)).
+- **Measure before you change.** Track a habit (when, where, with whom, what emotion) before trying to change it ([Might](https://matt.might.net/articles/how-to-change-your-behavior/)). A simple sheet works, with columns for the date, time spent, and whether you met your goal (0 or 1) ([Das](https://spud.gitbook.io/onboarding/week-1/two-daily-habits-to-start-now)). Do a time audit if your priorities seem off ([Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)).
 - **Batch email and turn off notifications.** Check email at set times, and turn answers you repeat into a post you can link ([Might](https://matt.might.net/articles/productivity-tips-hints-hacks-tricks-for-grad-students-academics/)).
 - **Start small and plan in actions.** Write specific actions and if/when-then rules, and begin with a minimal version you can keep during stressful weeks. After a lapse, forgive yourself and adjust the plan ([Might](https://matt.might.net/articles/how-to-change-your-behavior/)).
 - **Plan the year.** Map deadlines, venues, and milestones; update your CV and website; and meet your committee at least once a year ([Might](https://matt.might.net/articles/grad-student-resolutions/); [Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)).
@@ -38,7 +38,7 @@ topic: time-wellbeing
   - [Matt Might](https://matt.might.net/articles/productivity-tips-hints-hacks-tricks-for-grad-students-academics/) favors submitting good-enough work and publishing in stages.
   - [Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf) warn against submitting weak work, since "there is always another deadline around the corner," and favor a few strong papers over many weak ones.
   - [Karpathy](https://karpathy.github.io/2016/09/07/phd/) also warns against slicing one project into many small papers.
-- **Pace yourself.** A paper a year earlier or later matters little over a career, CS PhDs often take five to six years, and there's no pressure for a first-year paper ([Das](https://medium.com/student-voices/a-letter-to-my-younger-self-about-dealing-with-rejection-in-academia-da4f46ae9a9f); [Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)).
+- **Pace yourself.** A paper a year earlier or later matters little over a career, CS PhDs often take five to six years, and there's no pressure for a first-year paper ([Das](https://medium.com/student-voices/a-letter-to-my-younger-self-about-dealing-with-rejection-in-academia-da4f46ae9a9f); [Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)). Das judges progress by submissions rather than acceptances; one new submission a year is on track, and two is very good ([Das](https://spud.gitbook.io/onboarding/week-1/our-fundamental-measure-of-success)).
 
 ## Saying no
 
@@ -46,12 +46,12 @@ topic: time-wellbeing
 - **Decline by stating what you're saying yes to.** Define your goals, accept what fits them, and explain that context when you turn something down ([Ami Vora, on Deb Liu's newsletter](https://debliu.substack.com/p/how-to-say-no)).
 - **Take a day before committing.** Say yes only if you're still excited the next day ([Vora](https://debliu.substack.com/p/how-to-say-no)).
 - **Drop tasks that don't matter.** Stop doing a task and see what breaks; if nothing does, take it off your list ([Vora](https://debliu.substack.com/p/how-to-say-no)).
-- **Separate urgent from important.** Put research ahead of lower-value tasks ([Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)).
+- **Separate urgent from important.** Put research ahead of lower-value tasks ([Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)). Das suggests picking three tasks each morning, two for research and one for everything else, and dropping tasks that are neither urgent nor important ([Das](https://spud.gitbook.io/onboarding/week-3/time-management-strategies)).
 - **Keep a list of what you've done.** When you feel you aren't doing enough, review a list of accomplishments that wouldn't have happened without you ([Vora](https://debliu.substack.com/p/how-to-say-no)), or keep a daily note of small wins ([Sorbara, Cheeky Scientist](https://cheekyscientist.com/7-ways-phd-students-academics-deal-stress-anxiety-depression/)).
 
 ## Work-life balance in grad school
 
-- **Treat grad school as a full-time job, and plan your work.** Start early, set internal deadlines, and break big tasks into smaller subtasks. Leave trivial repetitive tasks (formatting, references) to the end of the day.
+- **Treat grad school as a full-time job, and plan your work.** A steady 40 hours a week beats 80-hour bursts before deadlines followed by recovery, and overwork hurts creativity ([Das](https://spud.gitbook.io/onboarding/week-3/time-management-strategies)). Start early, set internal deadlines, and break big tasks into smaller subtasks. Leave trivial repetitive tasks (formatting, references) to the end of the day.
 - **Tasks are not equal, mentally.** A new draft, a revision, debugging, and processing email each take a different kind of energy. Plan your day around that.
 - **Block out time before and after meetings and classes** to think things through.
 - **Organize and document everything.** Take notes, record lessons learned, and turn repeated tasks into a process.
