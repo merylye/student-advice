@@ -1,0 +1,113 @@
+# Pages CMS configuration (https://pagescms.org). Edit the site at https://app.pagescms.org
+media:
+  input: assets/files
+  output: /student-advice/assets/files
+
+content:
+  - name: topics
+    label: Topic pages
+    type: collection
+    path: topics
+    subfolders: false
+    view:
+      fields: [title]
+      default: { sort: title, order: asc }
+    fields:
+      - name: title
+        label: Page title
+        type: string
+        required: true
+      - name: topic
+        label: Topic ID (don't change; it links the page to the menu and library)
+        type: string
+        required: true
+      - name: body
+        label: Page text (Markdown)
+        type: code
+        options:
+          format: markdown
+
+  - name: home
+    label: Home page (intro text)
+    type: file
+    path: index.html
+
+  - name: sources
+    label: Home page (Sources section)
+    type: file
+    path: _includes/sources.md
+
+  - name: library
+    label: Library links
+    type: file
+    path: _data/resources.yml
+    list: true
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: author
+        type: string
+      - name: url
+        label: URL
+        type: string
+        required: true
+      - name: topics
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: starting-out, label: Starting Out in Research }
+            - { value: choosing, label: Choosing a Program and Advisor }
+            - { value: funding, label: Fellowships and Grants }
+            - { value: advisor, label: Working with Your Advisor/Mentor }
+            - { value: time-wellbeing, label: Time Management and Work-Life Balance }
+            - { value: research, label: Doing Research }
+            - { value: writing, label: Writing }
+            - { value: presenting, label: Presenting and Networking }
+            - { value: reviewing, label: Reviewing and Publishing }
+            - { value: ai, label: Using Generative AI }
+            - { value: careers, label: Careers }
+      - name: stage
+        type: select
+        options:
+          multiple: true
+          values: [prospective, early, mid, late, any]
+      - name: field
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: general, label: General }
+            - { value: cs, label: Computer science }
+            - { value: hci, label: HCI }
+            - { value: css, label: Computational social science }
+      - name: type
+        type: select
+        options:
+          values: [essay, paper, slides, video, book, template, collection, memoir]
+      - name: note
+        label: Note (optional one-line description)
+        type: text
+      - name: featured
+        label: Show on the home page
+        type: boolean
+
+  - name: topic-list
+    label: Topic menu (titles and order)
+    type: file
+    path: _data/topics.yml
+    list: true
+    fields:
+      - name: slug
+        label: Topic ID (don't change)
+        type: string
+      - name: group
+        label: Color group
+        type: select
+        options:
+          values: [start, work, share, long]
+      - name: title
+        type: string
+      - name: blurb
+        type: text
