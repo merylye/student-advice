@@ -15,12 +15,26 @@ topic: time-wellbeing
 ## How much to take on
 
 - **Keep two or three research threads going.** Not all of them will pan out, and when one is frustrating you can switch to another.
-- **Time-box your work.** Give a task a fixed amount of time, then compare what you expected to finish with what you did. The record teaches you to estimate, and work tends to expand or contract to fit the time you give it.
 - **Say yes to side projects that interest you.** A side project can become your most-cited paper, your first talk, or your dissertation area. Or you help and move on.
 - **Work in seasons.** Classes take more time in fall and spring, research in summer, networking at conferences. You don't need to do everything at once.
 - **Do a sufficient job in classes.** Your evaluation rests mostly on research progress. Make sure you learn something, but the last 10% of credit in a technical course may not be worth ten more hours.
+
+## How the PhD changes over time
+
+- **Years 1 to 3: exploration.** Learn as much as you can about different research, volunteer for service in your department and at conferences, meet as many people as possible, and say yes to almost every opportunity. This builds a network and helps you figure out what you are and aren't interested in.
+- **Year 4: focus.** Spend your time on what relates to your research and goals.
+- **Years 5 and 6: finish.** Focus on the thesis and your career, and say no to almost everything else.
+
+## Planning your time
+
+- **Treat grad school as a full-time job, and plan your work.** A steady 40 hours a week beats 80-hour bursts before deadlines followed by recovery, and overwork hurts creativity ([Das](https://spud.gitbook.io/onboarding/week-3/time-management-strategies)). Start early, set internal deadlines, and break big tasks into smaller subtasks. Leave trivial repetitive tasks (formatting, references) to the end of the day.
+- **Time-box your work.** Give a task a fixed amount of time, then compare what you expected to finish with what you did. The record teaches you to estimate, and work tends to expand or contract to fit the time you give it.
 - **Protect deep work.** Most productive work happens in a few quiet hours a day. Schedule them on purpose, for example in the morning.
 - **Don't overthink. Do something each week.** Searching for the "right" question or experiment leads to meeting after meeting with nothing to show. Sketch, build, pilot, and test; the more small experiments you run, the faster you find what works.
+- **Separate urgent from important.** Put research ahead of lower-value tasks ([Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)). Das suggests picking three tasks each morning, two for research and one for everything else, and dropping tasks that are neither urgent nor important ([Das](https://spud.gitbook.io/onboarding/week-3/time-management-strategies)).
+- **Tasks are not equal, mentally.** A new draft, a revision, debugging, and processing email each take a different kind of energy. Plan your day around that.
+- **Block out time before and after meetings and classes** to think things through.
+- **Plan the year.** Map deadlines, venues, and milestones; update your CV and website; and meet your committee at least once a year ([Might](https://matt.might.net/articles/grad-student-resolutions/); [Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)).
 
 ## Habits and productivity
 
@@ -28,12 +42,13 @@ topic: time-wellbeing
 - **Measure before you change.** Track a habit (when, where, with whom, what emotion) before trying to change it ([Might](https://matt.might.net/articles/how-to-change-your-behavior/)). A simple sheet works, with columns for the date, time spent, and whether you met your goal (0 or 1) ([Das](https://spud.gitbook.io/onboarding/week-1/two-daily-habits-to-start-now)). Do a time audit if your priorities seem off ([Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)).
 - **Batch email and turn off notifications.** Check email at set times, and turn answers you repeat into a post you can link ([Might](https://matt.might.net/articles/productivity-tips-hints-hacks-tricks-for-grad-students-academics/)).
 - **Start small and plan in actions.** Write specific actions and if/when-then rules, and begin with a minimal version you can keep during stressful weeks. After a lapse, forgive yourself and adjust the plan ([Might](https://matt.might.net/articles/how-to-change-your-behavior/)).
-- **Plan the year.** Map deadlines, venues, and milestones; update your CV and website; and meet your committee at least once a year ([Might](https://matt.might.net/articles/grad-student-resolutions/); [Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)).
+- **Organize and document everything.** Take notes, record lessons learned, and turn repeated tasks into a process.
 
 ## Deadlines and finishing
 
 - **Set your own deadline before the real one.** Finish a week early ([Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)), or set an internal deadline two weeks early and have a full draft reviewed with the real review form ([Karpathy](https://karpathy.github.io/2016/09/07/phd/)). Track deadlines yourself instead of relying on your advisor.
 - **Practice finishing.** Jean Yang counts finishing as a core research skill ([Yang](https://jxyzabc.blogspot.com/2017/09/the-genius-fallacy.html)).
+- **It's your paper.** You are the one who is excited about finishing it. No one cares more about *your* research than *you*.
 - **Submit to make the deadline?** There's mixed advice.
   - [Matt Might](https://matt.might.net/articles/productivity-tips-hints-hacks-tricks-for-grad-students-academics/) favors submitting good-enough work and publishing in stages.
   - [Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf) warn against submitting weak work, since "there is always another deadline around the corner," and favor a few strong papers over many weak ones.
@@ -46,17 +61,7 @@ topic: time-wellbeing
 - **Decline by stating what you're saying yes to.** Define your goals, accept what fits them, and explain that context when you turn something down ([Ami Vora, on Deb Liu's newsletter](https://debliu.substack.com/p/how-to-say-no)).
 - **Take a day before committing.** Say yes only if you're still excited the next day ([Vora](https://debliu.substack.com/p/how-to-say-no)).
 - **Drop tasks that don't matter.** Stop doing a task and see what breaks; if nothing does, take it off your list ([Vora](https://debliu.substack.com/p/how-to-say-no)).
-- **Separate urgent from important.** Put research ahead of lower-value tasks ([Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)). Das suggests picking three tasks each morning, two for research and one for everything else, and dropping tasks that are neither urgent nor important ([Das](https://spud.gitbook.io/onboarding/week-3/time-management-strategies)).
-- **Keep a list of what you've done.** When you feel you aren't doing enough, review a list of accomplishments that wouldn't have happened without you ([Vora](https://debliu.substack.com/p/how-to-say-no)), or keep a daily note of small wins ([Sorbara, Cheeky Scientist](https://cheekyscientist.com/7-ways-phd-students-academics-deal-stress-anxiety-depression/)).
-
-## Work-life balance in grad school
-
-- **Treat grad school as a full-time job, and plan your work.** A steady 40 hours a week beats 80-hour bursts before deadlines followed by recovery, and overwork hurts creativity ([Das](https://spud.gitbook.io/onboarding/week-3/time-management-strategies)). Start early, set internal deadlines, and break big tasks into smaller subtasks. Leave trivial repetitive tasks (formatting, references) to the end of the day.
-- **Tasks are not equal, mentally.** A new draft, a revision, debugging, and processing email each take a different kind of energy. Plan your day around that.
-- **Block out time before and after meetings and classes** to think things through.
-- **Organize and document everything.** Take notes, record lessons learned, and turn repeated tasks into a process.
 - **Set limits.** You don't have to reply immediately; use scheduled send. If a meeting time is too early or too late, suggest another.
-- **It's your paper.** You are the one who is excited about finishing it. No one cares more about *your* research than *you*.
 
 ## Failure and rejection
 
@@ -82,6 +87,7 @@ topic: time-wellbeing
 
 - **Almost everyone feels this.** Tenured professors and successful researchers describe the same feelings ([Fiesler](https://cfiesler.medium.com/tenured-professor-rogers-talks-about-imposter-syndrome-229e0a546ac1); [Ko](https://medium.com/bits-and-behavior/reflections-on-my-academic-insecurity-b2fa0df25b6e)).
 - **Stop comparing yourself to peers.** You see your own failures and others' successes. Compare your progress with your advisor's expectations instead ([Fiesler](https://cfiesler.medium.com/tenured-professor-rogers-talks-about-imposter-syndrome-229e0a546ac1); [Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)).
+- **Keep a list of what you've done.** When you feel you aren't doing enough, review a list of accomplishments that wouldn't have happened without you ([Vora](https://debliu.substack.com/p/how-to-say-no)), or keep a daily note of small wins ([Sorbara, Cheeky Scientist](https://cheekyscientist.com/7-ways-phd-students-academics-deal-stress-anxiety-depression/)).
 - **Reject the genius myth.** Discipline and finishing work matter more than raw intelligence, and the myth favors people who "look smart" ([Yang](https://jxyzabc.blogspot.com/2017/09/the-genius-fallacy.html)).
 - **Make your struggles visible.** Hiding insecurity can hold you back (Amy Ko didn't advocate for herself on the job market) and leaves others feeling alone. Talk with colleagues, especially on days you feel like a fake ([Ko](https://medium.com/bits-and-behavior/reflections-on-my-academic-insecurity-b2fa0df25b6e); [Fiesler](https://cfiesler.medium.com/tenured-professor-rogers-talks-about-imposter-syndrome-229e0a546ac1)).
 - **Speak up for others.** Challenge elitist or exclusionary remarks, and acknowledge the role of luck and mentors in your own path ([Ko](https://medium.com/bits-and-behavior/reflections-on-my-academic-insecurity-b2fa0df25b6e); [Yang](https://jxyzabc.blogspot.com/2017/09/the-genius-fallacy.html)).
@@ -95,4 +101,3 @@ topic: time-wellbeing
 - **Everyone in grad school is smart, so strive to be kind as well**, to yourself, your collaborators, and everyone outside research.
 - **Watch for depression and act on it.** "It's OK to get depressed. It's not OK to do nothing about it" ([Might](https://matt.might.net/articles/grad-student-resolutions/)). Depression and anxiety are treatable, and there is no shame in therapy or medication ([Sorbara](https://cheekyscientist.com/7-ways-phd-students-academics-deal-stress-anxiety-depression/)).
 - **Find support.** Therapy and counseling are common among PhD students; find out what your university's counseling service and health insurance cover.
-- **Define success on your own terms.** Academia is one path among many ([Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)).

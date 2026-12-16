@@ -50,6 +50,16 @@ topic: choosing
 - **A detailed letter matters more than a famous name.** A detailed letter from a less-known researcher who supervised you closely is worth more than a vague one from a well-known name ([Nguyen](https://raw.githubusercontent.com/nguyenthanhvuh/phd-cs-us/main/demystify.pdf); [Andersen](https://da-data.blogspot.com/2015/03/reflecting-on-cs-graduate-admissions.html)). Connections between your writers and prospective advisors still help ([Sap](https://maartensap.com/notes/01-apply-grad-school.html); [Liu et al.](https://blog.nelsonliu.me/2019/10/24/student-perspectives-on-applying-to-nlp-phd-programs/)).
 - **Letters from postdocs or grad students?** Don't ask for rec letters from postdoc or PhD students. I would rank rec letters in this order: research faculty, teaching faculty, industry supervisors/managers/mentors.
 
+### Asking for letters
+
+- **Ask people who know your research.** Research-based letters count much more than letters from course instructors ([Kamath](https://kamathematics.wordpress.com/2021/08/18/how-to-ask-for-a-letter-of-recommendation/); [Ko](https://faculty.washington.edu/ajko/faq)).
+- **Give plenty of lead time.** Ko asks for at least two weeks and prefers a month; Kamath asks for at least six weeks ([Kamath](https://kamathematics.wordpress.com/2021/08/18/how-to-ask-for-a-letter-of-recommendation/); [Ko](https://faculty.washington.edu/ajko/faq)). Earlier is safer.
+- **Ask whether they can write a *strong* letter.** This gives the writer a graceful way to decline ([Harchol-Balter](https://www.cs.cmu.edu/~harchol/gradschooltalk.pdf); [Might](https://matt.might.net/articles/how-to-apply-and-get-in-to-graduate-school-in-science-mathematics-engineering-or-computer-science/)).
+- **Make the writer's job easy.** Send a spreadsheet of programs and deadlines, your statement, CV, and transcript, and a list of concrete work you did with them. Give an early deadline, send reminders, thank them, and waive your right to see the letter ([Kamath](https://kamathematics.wordpress.com/2021/08/18/how-to-ask-for-a-letter-of-recommendation/); [Ernst](https://homes.cs.washington.edu/~mernst/advice/academic-job.html); [Sap](https://maartensap.com/notes/01-apply-grad-school.html); [Sherry](https://web.archive.org/web/20230529022655/https://people.eecs.berkeley.edu/~justine/advice.pdf)).
+- **Draft your own letter?** There's mixed advice.
+  - [Ernst](https://homes.cs.washington.edu/~mernst/advice/academic-job.html) suggests offering to help.
+  - [Kamath](https://kamathematics.wordpress.com/2021/08/18/how-to-ask-for-a-letter-of-recommendation/) calls it unacceptable for writers to have applicants draft letters they sign, and advises being positive and specific if you're asked to.
+
 ## The statement of purpose
 
 - **Treat it as an argument for your research potential and fit.** Readers want evidence that you are prepared, focused on a subfield, and a match for the program ([Schneider](https://nschneid.medium.com/inside-ph-d-admissions-what-readers-look-for-in-a-statement-of-purpose-3db4e6081f80); [Weng](https://tinyurl.com/phd-sop-tips); [MIT CommLab](https://mitcommlab.mit.edu/eecs/commkit/graduate-school-personal-statement/)).
@@ -81,7 +91,6 @@ Example statements are collected at [CS-SOP](https://cs-sop.org).
 
 ## Evaluating a potential advisor
 
-- **Talk to their current students.** Ask each of them how they work with the advisor and about the good and bad parts of the relationship.
 - **Know your own working style.** Do you prefer working very collaboratively or more independently? Direct or less direct communication? Feedback through negative or positive examples? Hands-on management or independence? More independence is not always the right fit for your learning needs, even if you prefer it.
 - **Check the fit with their research.** If your interests aren't core to an advisor's work, consider whether someone else fits better. Some faculty won't change scope much, and grants can constrain what projects are possible, so ask about funding.
 - **Junior and senior advisors offer different things.** A newer professor may have more time, empathy, and openness to new areas, but fewer grants and connections. A junior and senior co-advising combination can balance this. Pre-tenure advisors also tend to be more ambitious, and tenure review can interrupt a PhD ([Barres](https://hst.mit.edu/sites/default/files/media/files/Barres%20BA.Neuron.80.275.2013.pdf); [Tasse](https://talesnideas.blogspot.com/2014/08/phd-grind-part-1-of-n-advisor-picking.html)).
@@ -108,7 +117,7 @@ Example statements are collected at [CS-SOP](https://cs-sop.org).
 
 ### Talking to students
 
-- **At visit days, talk to students most**, and use the same question list at every school ([Liu et al.](https://blog.nelsonliu.me/2019/10/24/student-perspectives-on-applying-to-nlp-phd-programs/); [Sap](https://maartensap.com/notes/01-apply-grad-school.html); [Harchol-Balter](https://www.cs.cmu.edu/~harchol/gradschooltalk.pdf)).
+- **Talk to current students most**, especially at visit days. Ask each of them how they work with the advisor and about the good and bad parts of the relationship, and use the same question list at every school ([Liu et al.](https://blog.nelsonliu.me/2019/10/24/student-perspectives-on-applying-to-nlp-phd-programs/); [Sap](https://maartensap.com/notes/01-apply-grad-school.html); [Harchol-Balter](https://www.cs.cmu.edu/~harchol/gradschooltalk.pdf)).
 - **Talk to former students too, without the advisor present.** Former members can answer harder questions ([Carpenter](http://www.sciencemag.org/careers/2007/07/choose-adviser-be-armchair-anthropologist); [Barres](https://hst.mit.edu/sites/default/files/media/files/Barres%20BA.Neuron.80.275.2013.pdf)).
 - **Ask about behaviors instead of labels.** "Is my advisor good?" or "Are they hands-on?" rarely separates advisors. Ask about feedback on writing, meeting cancellations, email response time, check-in frequency, and how the advisor acts on bad-news days ([Tasse](https://talesnideas.blogspot.com/2014/08/phd-grind-part-1-of-n-advisor-picking.html); [Dettmers](https://timdettmers.com/2022/03/13/how-to-choose-your-grad-school/)).
 - **Ask about pressure and duties:** how much the advisor shields students from funding pressure, and how much time goes to non-research work ([Tasse](https://talesnideas.blogspot.com/2014/08/phd-grind-part-1-of-n-advisor-picking.html)).

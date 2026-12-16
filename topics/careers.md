@@ -3,16 +3,6 @@ title: Careers
 topic: careers
 ---
 
-## How the PhD changes over time
-
-- **Years 1 to 3: exploration.** Learn as much as you can about different research, volunteer for service in your department and at conferences, meet as many people as possible, and say yes to almost every opportunity. This builds a network and helps you figure out what you are and aren't interested in.
-- **Year 4: focus.** Spend your time on what relates to your research and goals.
-- **Years 5 and 6: finish.** Focus on the thesis and your career, and say no to almost everything else.
-
-## Research taste
-
-Early on, it's natural to judge your work by other people's opinions: your advisor, reviewers, the audience at a talk. Over time, develop your own sense of what good research is. Different communities value different kinds of work, so one community's judgment doesn't define the value of yours.
-
 ## Academia or industry
 
 People choose differently, for different reasons:
@@ -24,6 +14,8 @@ People choose differently, for different reasons:
 - Some care most about impact on policy or communities. That requires translating your work for those audiences and building relationships with them, beyond publishing.
 
 **Impact starts local.** Big-picture societal impact is hard to see or control, and thinking too far ahead gets stressful. Focus on what you can do for your local community and bubble, and the gratification is much more immediate. Let your interests and passions guide the rest.
+
+**Define success on your own terms.** Academia is one path among many ([Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf)).
 
 ## Teaching
 

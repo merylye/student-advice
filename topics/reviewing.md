@@ -39,10 +39,6 @@ Processes change from year to year and venue to venue, so check the current call
 - **Be compassionate and constructive.** Comment on the work, never the authors, and suggest how to improve the paper ([Das](https://sauvik-das.medium.com/a-quick-guide-to-reviewing-papers-quick-fe9a493ed228); [CVPR 2022](https://cvpr2022.thecvf.com/sites/default/files/2021-11/How%20to%20be%20a%20good%20reviewer-tutorials%20for%20cvpr2022%20reviewers.pptx.pdf)).
 - **Be reliable.** Submit on time, read the rebuttal and say whether it changed your view, and send ethics concerns to the chairs ([CVPR 2022](https://cvpr2022.thecvf.com/sites/default/files/2021-11/How%20to%20be%20a%20good%20reviewer-tutorials%20for%20cvpr2022%20reviewers.pptx.pdf)).
 
-## Practice: a mock program committee
-
-Review a paper on your own, then discuss it in a small group as if you were the committee. Compare your judgments with the actual reviews, read the authors' rebuttal and decide whether you would change your score, and then read the final version to see whether it delivered what the rebuttal promised.
-
 ## Writing rebuttals
 
 - **Structure it around the reviews.** Respond point by point in the reviewers' own terms, refer to reviewers by label, and put major points before minor ones. Bigham opens with thanks and a one- or two-sentence summary of the contribution ([Elmqvist](https://sites.umiacs.umd.edu/elm/2016/11/19/writing-rebuttals/); [Bigham](http://jeffreybigham.com/blog/2019/jeffs-rebuttal-guide.html)).

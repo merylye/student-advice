@@ -22,6 +22,8 @@ topic: presenting
 - **Make each slide title state the slide's point.** Informative titles help listeners who drift off, and test whether you understand each slide ([Shewchuk](https://people.eecs.berkeley.edu/~jrs/speaking.html); [Ernst](https://homes.cs.washington.edu/~mernst/advice/giving-talk.html)).
 - **Use large type and real figures.** Use large sans-serif fonts, and prefer real figures over text and clip art ([Shewchuk](https://people.eecs.berkeley.edu/~jrs/speaking.html); [Ernst](https://homes.cs.washington.edu/~mernst/advice/giving-talk.html)).
 - **Remove clutter:** logos, repeated conference names, decorations, and transitions ([Shewchuk](https://people.eecs.berkeley.edu/~jrs/speaking.html); [Ernst](https://homes.cs.washington.edu/~mernst/advice/giving-talk.html)).
+- **Keep text light.** Use highlighting and opacity to direct attention.
+- **Check your colors on the projector.** They can look very different from your laptop.
 - **Don't read your slides.** Explain what matters and how the parts connect ([Shewchuk](https://people.eecs.berkeley.edu/~jrs/speaking.html); [Ernst](https://homes.cs.washington.edu/~mernst/advice/giving-talk.html)).
 - **Outline slides?** There's mixed advice.
   - [Ernst](https://homes.cs.washington.edu/~mernst/advice/giving-talk.html) says never open with one and use one only at major section breaks.
@@ -41,8 +43,6 @@ Things people notice when they first watch a recording of themselves:
 - Speaking too fast, or at one constant pace. Pause longer than feels natural for emphasis. Varying your tone may feel fake at first.
 - A weak opening. How you walk on and say your first words sets your credibility.
 - Long, hedged answers in Q&A. Drop "I guess" and answer the question.
-- Too much text on slides. Use highlighting and opacity to direct attention.
-- Projector colors that look very different from your laptop.
 
 From the talk guides:
 

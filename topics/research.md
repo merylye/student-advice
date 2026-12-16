@@ -35,35 +35,6 @@ topic: research
 >
 > -[Sarah Scheffler](https://www.sarahscheffler.net)
 
-## Reading papers
-
-S. Keshav's [three-pass method](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf) is a common approach:
-
-- **Pass 1 (5 to 10 minutes).** Read the title, abstract, introduction, section headings, and conclusions, and glance at the references. Then answer the "five Cs": *category* (what type of paper is it?), *context* (what work does it build on?), *correctness* (do the assumptions look valid?), *contributions* (what are the main ones?), and *clarity* (is it well written?). Decide whether to keep going.
-- **Pass 2 (up to an hour).** Read carefully but skip proofs and details. Look closely at figures and graphs, and mark references you haven't read.
-- **Pass 3 (several hours).** Virtually recreate the work: make the same assumptions and see whether you'd reach the same conclusions. The third pass surfaces hidden assumptions and ideas for future work.
-
-More advice on reading:
-
-- **Ask your advisor for a starter reading list** of core papers in your area and your methods, and work through it in your first month or so. Reading early keeps you from spending a year on a project and then learning from a reviewer that it has been done ([Das](https://spud.gitbook.io/onboarding/resources/starter-reading-list)).
-- **Write as you read.** Take margin notes, restate ideas in your own words for your future self, and record questions, assumptions, and ideas for future work ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html); [Kung](https://www.eecs.harvard.edu/htk/phdadvice/)).
-- **Keep a searchable record of what you read**, such as a notes file with a citation at the top of each entry, or a spreadsheet with one row per source and columns for conclusions and your reactions ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html); [A Lawn Unto Herself](https://alawuntoherself.com/2016/05/20/how-i-use-excel-to-manage-my-literature-review/)). It should support synthesis, not only storage. Write down each paper's key contribution to you, and share the list (with your keywords) with your advisor so they can spot blind spots.
-- **Read creatively as well as critically.** Ask what is good in a paper, where else it could apply, and what you would do next. Judging why papers are good or bad builds your own taste ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html); [Qian](https://medium.com/digital-diplomacy/how-to-look-for-ideas-in-computer-science-research-7a3fa6f4696f)).
-- **Give hard papers time.** In a new area a paper can take hours. Start early, read slowly, read with a friend, and go to background material when stuck ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html)).
-- **Read a few papers deeply and skim the rest.** Nielsen suggests picking about a dozen key papers a year to read carefully while skimming widely ([Nielsen](https://web.archive.org/web/20260824165302/https://michaelnielsen.org/blog/principles-of-effective-research/)).
-- **Balance reading with your own thinking.** Hamming warns against absorbing others' solutions before thinking a problem through yourself, and Kung says thinking matters more than reading. Eisner and Keshav put more weight on careful reading ([Hamming](https://www.cs.princeton.edu/~jrex/teaching/spring2005/fft/hamming.html); [Kung](https://www.eecs.harvard.edu/htk/phdadvice/)).
-
-## Searching and managing the literature
-
-- **Ask an expert.** Find people who have already synthesized the literature for you, from the top down (review papers, book chapters) and from the bottom up (one strong paper, expanded outward). Your advisor's papers and what they cite, related work sections, course reading lists, labmates, and the authors themselves are all good starting points.
-- **Turn each search into a question.** Break your area into smaller p's or subquestions first. Each search should be a question, not a cluster of broad ideas.
-- **Track your keywords.** Start from your research question, circle the most important terms, think of synonyms, and collect new keywords from your first pass. Ask scientists in nearby areas what they call it.
-- **Start from a few recent papers and follow citations both ways.** Find three to five recent papers or a survey, read their related-work sections, then follow references backward and citing papers forward until no new work appears ([Keshav](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf); [Ellis and Levy](http://inform.nu/Articles/Vol11/ISJv11p017-033Ellis486.pdf)).
-- **Identify the key people and venues.** Notice which authors recur, check their websites, and browse recent proceedings of the top venues. Ask senior people for their favorite papers ([Keshav](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf); [Kung](https://www.eecs.harvard.edu/htk/phdadvice/)).
-- **Use existing guides.** Surveys, syllabi, tutorials, textbook chapters, and dissertation literature reviews save time. Eisner suggests reading later explanations of an idea before its original paper ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html)).
-
-## Mapping a research space
-
 <div class="exercise" markdown="1">
 ### Exercise: map your research space
 
@@ -76,7 +47,33 @@ More advice on reading:
 Example: a project on conversation branching for virtual patients led to the abstraction "where is retrying important?", which pointed to parallel work in sports, learning sciences, educational games, music, and design prototyping.
 </div>
 
-## Formulating research questions
+## Reading papers
+
+S. Keshav's [three-pass method](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf) is a common approach:
+
+- **Pass 1 (5 to 10 minutes).** Read the title, abstract, introduction, section headings, and conclusions, and glance at the references. Then answer the "five Cs": *category* (what type of paper is it?), *context* (what work does it build on?), *correctness* (do the assumptions look valid?), *contributions* (what are the main ones?), and *clarity* (is it well written?). Decide whether to keep going.
+- **Pass 2 (up to an hour).** Read carefully but skip proofs and details. Look closely at figures and graphs, and mark references you haven't read.
+- **Pass 3 (several hours).** Virtually recreate the work: make the same assumptions and see whether you'd reach the same conclusions. The third pass surfaces hidden assumptions and ideas for future work.
+
+More advice on reading:
+
+- **Write as you read.** Take margin notes, restate ideas in your own words for your future self, and record questions, assumptions, and ideas for future work ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html); [Kung](https://www.eecs.harvard.edu/htk/phdadvice/)).
+- **Read creatively as well as critically.** Ask what is good in a paper, where else it could apply, and what you would do next. Judging why papers are good or bad builds your own taste ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html); [Qian](https://medium.com/digital-diplomacy/how-to-look-for-ideas-in-computer-science-research-7a3fa6f4696f)).
+- **Give hard papers time.** In a new area a paper can take hours. Start early, read slowly, read with a friend, and go to background material when stuck ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html)).
+- **Read a few papers deeply and skim the rest.** Nielsen suggests picking about a dozen key papers a year to read carefully while skimming widely ([Nielsen](https://web.archive.org/web/20260824165302/https://michaelnielsen.org/blog/principles-of-effective-research/)).
+- **Balance reading with your own thinking.** Hamming warns against absorbing others' solutions before thinking a problem through yourself, and Kung says thinking matters more than reading. Eisner and Keshav put more weight on careful reading ([Hamming](https://www.cs.princeton.edu/~jrex/teaching/spring2005/fft/hamming.html); [Kung](https://www.eecs.harvard.edu/htk/phdadvice/)).
+
+## Searching and managing the literature
+
+- **Ask an expert.** Find people who have already synthesized the literature for you, from the top down (review papers, book chapters) and from the bottom up (one strong paper, expanded outward). Your advisor's papers and what they cite, related work sections, course reading lists, labmates, and the authors themselves are all good starting points, and senior people can name their favorite papers ([Kung](https://www.eecs.harvard.edu/htk/phdadvice/)). Ask your advisor for a starter reading list of core papers in your area and your methods, and work through it in your first month or so. Reading early keeps you from spending a year on a project and then learning from a reviewer that it has been done ([Das](https://spud.gitbook.io/onboarding/resources/starter-reading-list)).
+- **Turn each search into a question.** Break your area into smaller p's or subquestions first. Each search should be a question, not a cluster of broad ideas.
+- **Track your keywords.** Start from your research question, circle the most important terms, think of synonyms, and collect new keywords from your first pass. Ask scientists in nearby areas what they call it.
+- **Start from a few recent papers and follow citations both ways.** Find three to five recent papers or a survey, read their related-work sections, then follow references backward and citing papers forward until no new work appears ([Keshav](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf); [Ellis and Levy](http://inform.nu/Articles/Vol11/ISJv11p017-033Ellis486.pdf)).
+- **Identify the key people and venues.** Notice which authors recur, check their websites, and browse recent proceedings of the top venues. ([Keshav](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)).
+- **Use existing guides.** Surveys, syllabi, tutorials, textbook chapters, and dissertation literature reviews save time. Eisner suggests reading later explanations of an idea before its original paper ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html)).
+- **Keep a searchable record of what you read**, such as a notes file with a citation at the top of each entry, or a spreadsheet with one row per source and columns for conclusions and your reactions ([Eisner](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html); [A Lawn Unto Herself](https://alawuntoherself.com/2016/05/20/how-i-use-excel-to-manage-my-literature-review/)). It should support synthesis, not only storage. Write down each paper's key contribution to you, and share the list (with your keywords) with your advisor so they can spot blind spots.
+
+## Research questions and hypotheses
 
 A good research question expresses a gap or new direction in the literature, is specific enough to be meaningful, can be answered with available methods and data, and provides the basis for understanding your paper's contribution. Expect to iterate between literature, data, and methods; it is normal to refine questions once you see what your data can answer.
 
@@ -87,9 +84,7 @@ A good research question expresses a gap or new direction in the literature, is 
 
 For example, Gilbert and Karahalios (CHI 2009) asked: "The existing literature suggests seven dimensions of tie strength... As manifested in social media, can these dimensions predict tie strength? In what combination?" and "What are the limitations of a tie strength model based solely on social media?"
 
-## Generating questions and hypotheses
-
-- **Test a question against explicit criteria.** Is it interesting, theoretically sound, important, novel, and informative under every plausible outcome ([Ko](https://faculty.washington.edu/ajko/papers/Ko2019StudyDesign.pdf))? Does it fill a gap, extend prior work, or address flaws in current solutions ([Ellis and Levy](http://inform.nu/Articles/Vol11/ISJv11p017-033Ellis486.pdf))?
+- **Test a question against explicit criteria.** Is it interesting, theoretically sound, important, novel, and informative under every plausible outcome ([Ko](https://faculty.washington.edu/ajko/papers/Ko2019StudyDesign.pdf))?
 - **Write the argument for your question as claims with evidence.** A short chain of claims, each backed by sources, is quick to revise and easy to get feedback on. Expect readers to ask "says who?" and "based on what?" ([Ko](https://faculty.washington.edu/ajko/papers/Ko2019StudyDesign.pdf)).
 - **Derive questions in order.** Topic leads to problem, problem to goals, goals to specific answerable questions, and questions to method ([Ellis and Levy](http://inform.nu/Articles/Vol11/ISJv11p017-033Ellis486.pdf)).
 - **Generalize from small observations.** Pursue a surprising small finding if it may belong to a larger space, and solve problems as instances of a class ([Qian](https://medium.com/digital-diplomacy/how-to-look-for-ideas-in-computer-science-research-7a3fa6f4696f); [Hamming](https://www.cs.princeton.edu/~jrex/teaching/spring2005/fft/hamming.html)).
@@ -139,8 +134,6 @@ Imagine it's a year from now and you're writing the paper on your first project.
 - **Outline the paper before running the study.** Draft the introduction, claims, related work, method, analysis plan, and limitations, then review it as a peer reviewer would ([Ko](https://faculty.washington.edu/ajko/papers/Ko2019StudyDesign.pdf)).
 - **Keep designs simple and reproducible** ([Patterson](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf)), and expect your plan to change during execution ([Kung](https://www.eecs.harvard.edu/htk/phdadvice/)).
 
-## Moving fast: lean research
-
 <div class="exercise" markdown="1">
 ### Exercise: plan a lean test
 
@@ -169,4 +162,5 @@ A paper can make more than one contribution, but name the primary one. Artifact 
 - **Write down a vision.** Decide what kind of researcher you want to become, and aim for a combination of abilities few others have ([Nielsen](https://web.archive.org/web/20260824165302/https://michaelnielsen.org/blog/principles-of-effective-research/)).
 - **Keep practicing new skills.** Pick courses and internships that stretch you, and watch for complacency, such as when your new ideas don't excite you but look like a safe paper ([Das](https://sauvik-das.medium.com/always-be-epic-97bf5dcd8ba5)).
 - **Write to think.** Writing extends your reasoning ([Blum](https://www.cs.cmu.edu/~mblum/research/pdf/grad.html)).
+- **Develop your own research taste.** Early on, it's natural to judge your work by other people's opinions: your advisor, reviewers, the audience at a talk. Over time, develop your own sense of what good research is. Different communities value different kinds of work, so one community's judgment doesn't define the value of yours.
 - **Handling conflict.** Hamming advises picking your battles and presenting accomplished facts instead of asking permission. Nielsen advises addressing conflicts directly and early, after preparing for the conversation.
