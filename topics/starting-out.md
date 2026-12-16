@@ -19,15 +19,8 @@ topic: starting-out
 - **Use courses as an entry point.** Take project-based and graduate-level courses, and consider turning a course project into research with that professor ([Stanford CS](https://web.archive.org/web/20230328020500/https://cs.stanford.edu/degrees/phd/PhD/GraduateSchoolAdvice.pdf); [CRA](https://conquer.cra.org/wp-content/uploads/2021/11/ThePhDinComputing_CRAEWebinar.pdf)).
 - **Apply for funded summer research.** Look into NSF REUs and your university's undergraduate research funding.
 - **Make time during the year.** Aim to work a few hours a week with a professor across a full academic year, and consider a lighter course load if you can still graduate on time ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html)).
-- **Build a portfolio if you lack publications.** Projects, reimplementations, blog posts, and follow-up work on papers all count ([Krishnamurthi](https://parentheticallyspeaking.org/articles/us-cs-phd-faq/)). For computational social science, D-Lab's guide lists three steps: skills, a portfolio, and community ([D-Lab](https://dlab.berkeley.edu/news/introducing-three-step-guide-training-computational-social-science-students)).
 
-## Unwritten rules
-
-- **Expect unwritten rules.** Much of how research works, from authorship norms to how often to check in, is never written down, and not knowing these norms can feel like not belonging. First-generation students and others outside academic networks are often less comfortable asking ([Calarco](https://scatter.wordpress.com/2018/07/24/guest-post-grad-schools-hidden-curriculum/); [Nakai and Guo](https://pg.ucsd.edu/publications/hidden-curriculum-undergrad-mentoring_ICER-2023.pdf)).
-- **Ask anyway.** Assume someone can teach you any new task, look for that information before struggling alone, and test whether professors will answer, since most will ([Calarco](https://scatter.wordpress.com/2018/07/24/guest-post-grad-schools-hidden-curriculum/)). A good first question for a senior student in the lab: what do you wish you had known when you joined?
-- **Pass it on.** Share what you learn with newer students. Peer-written guides handed out in intro courses reach students who are not already well connected ([Calarco](https://scatter.wordpress.com/2018/07/24/guest-post-grad-schools-hidden-curriculum/); [Nakai and Guo](https://pg.ucsd.edu/publications/hidden-curriculum-undergrad-mentoring_ICER-2023.pdf)).
-
-## Evaluating good research
+## How to evaluate good research
 
 A quick way to understand any paper, including your own project, is to answer five questions:
 
@@ -37,7 +30,7 @@ A quick way to understand any paper, including your own project, is to answer fi
 4. What did they find, why is it important, and what are the shortcomings and limitations?
 5. How does it generalize? What are the new directions, implications, and next steps?
 
-## Thinking about a PhD?
+## Should I pursue a PhD?
 
 A PhD is a job where you are trained to become an independent researcher.
 
