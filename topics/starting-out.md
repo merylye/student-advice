@@ -9,7 +9,7 @@ topic: starting-out
 
 ## Advice when getting involved
 
-- **Be proactive.** Don't take it personally if faculty/PhD students aren't approaching you. Initiate contact, go to office hours, and ask for specific things. It is much easier for a mentor to respond to a specific request than to a vague ask for mentorship.
+- **Be proactive.** Don't expect faculty and PhD students to approach you. _You_ have to initiate contact---go to office hours and ask for specific things. Be transparent if you are trying to learn more about a particular topic or to gauge opportunities in a space you're still foreign to. It is much easier for a mentor to respond to a specific request than to a vague ask for mentorship.
 - **Good mentors make all the difference.** A good mentor can foster a passion, and a bad mentor can kill an interest. Build your team of mentors deliberately, and when you're willing and ready, be one for someone younger than you.
 - **Find multiple mentors.** Rather than searching for one perfect mentor, build a team where each person provides something you need, whether that's a certain skill or specific field knowledge. Mentors can be faculty, staff, or other students. I highly recommend having non-advisor faculty mentors!
 
@@ -35,13 +35,13 @@ A quick way to understand any paper, including your own project, is to answer fi
 A PhD is a job where you are trained to become an independent researcher.
 
 - **Try research before deciding.** Doing research is the best way to learn whether you like it, ideally alongside an internship or job in your field so you can compare ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html); [CRA](https://conquer.cra.org/wp-content/uploads/2021/11/ThePhDinComputing_CRAEWebinar.pdf)).
-- **Talk to people about their days.** Ask professors, PhD students, and friends in industry what they like and dislike about their work ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html)).
+- **Talk to people in industry and research.** Ask professors, PhD students, and friends in industry what they like and dislike about their work ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html)).
+- **Build toward three strong letters.** One professor who knows your work well is worth more than brief stints with many. Count your likely strong letters by junior year, and if you have fewer than three, work with more faculty ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html); [Stanford CS](https://web.archive.org/web/20230328020500/https://cs.stanford.edu/degrees/phd/PhD/GraduateSchoolAdvice.pdf)).
 - **Know your reason.** A PhD requires caring about a topic enough to generate your own questions, and a strong reason helps you persist through rejected papers and the mid-PhD slump. If you are unsure, working in industry first is fine ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html); [Krishnamurthi](https://parentheticallyspeaking.org/articles/us-cs-phd-faq/); [Blum](https://www.cs.cmu.edu/~mblum/research/pdf/grad.html)).
-- **Funding exists.** CS PhDs in the US are usually fully funded with tuition and a stipend. Plan for about six years ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html); [Krishnamurthi](https://parentheticallyspeaking.org/articles/us-cs-phd-faq/); [CRA](https://conquer.cra.org/wp-content/uploads/2021/11/ThePhDinComputing_CRAEWebinar.pdf)).
-- **Master's first?** There's mixed advice.
+- **Funding exists.** CS PhDs in the US are usually fully funded with tuition and a stipend. Plan for about five to six years ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html); [Krishnamurthi](https://parentheticallyspeaking.org/articles/us-cs-phd-faq/); [CRA](https://conquer.cra.org/wp-content/uploads/2021/11/ThePhDinComputing_CRAEWebinar.pdf)).
+- **Should you do a master's first?** There's mixed advice.
   - [Stanford CS](https://web.archive.org/web/20230328020500/https://cs.stanford.edu/degrees/phd/PhD/GraduateSchoolAdvice.pdf) says an MS "isn't required!" and recommends applying straight to the PhD if you want research.
   - [Krishnamurthi](https://parentheticallyspeaking.org/articles/us-cs-phd-faq/) suggests a research-track master's if your CS background is weak or you want to test research first.
   - [CRA](https://conquer.cra.org/wp-content/uploads/2021/11/ThePhDinComputing_CRAEWebinar.pdf) notes a master's may shorten the PhD.
-- **Build toward three strong letters.** One professor who knows your work well is worth more than brief stints with many. Count your likely strong letters by junior year, and if you have fewer than three, work with more faculty ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html); [Stanford CS](https://web.archive.org/web/20230328020500/https://cs.stanford.edu/degrees/phd/PhD/GraduateSchoolAdvice.pdf)).
 
 If you're applying, see [Choosing a Program and Advisor](../choosing/).
