@@ -7,11 +7,11 @@ topic: starting-out
 - [**Break out of the undergraduate mentality.**](https://cacm.acm.org/blogcacm/ph-d-s-from-the-facultys-perspective) Don't fixate on coursework and grades. The purpose of taking classes is to gain knowledge that you can then apply to your research, so don't get bogged down in trying to get an A. During my PhD orientation, the department head joked, "If you're getting a B+ in a class, you're not spending enough time on research." That being said, you should still _try_ to learn the material in your courses, just don't stress about grades and prioritize your research responsibilities. 
 - **Expect to spend time confused. You're not wasting your time!** Not knowing what you don't know is part of starting out. Most of your early attempts won't work, and part of research is learning what to try next. Ask lots of questions early so you don't spend weeks going in the wrong direction. I like to say "there are stupid questions, but asking them is a rite of passage" (≧ᗜ≦). 
 
-## Getting involved
+## Advice when getting involved
 
-- **Be proactive.** Don't take it personally if faculty/PhD students aren't approaching you. Initiate contact, come to office hours, and ask for specific things. It is much easier for a mentor to respond to a specific request than to a vague ask for mentorship.
-- **Good mentors make all the difference.** A good mentor can foster a passion, and a bad mentor can kill an interest. Build your team of mentors deliberately, and when you're ready, become one for someone younger than you.
-- **Find multiple mentors.** Rather than searching for one perfect mentor, build a team where each person provides something you need. Mentors can be faculty, staff, or other students. I highly recommend having non-advisor faculty mentors.
+- **Be proactive.** Don't take it personally if faculty/PhD students aren't approaching you. Initiate contact, go to office hours, and ask for specific things. It is much easier for a mentor to respond to a specific request than to a vague ask for mentorship.
+- **Good mentors make all the difference.** A good mentor can foster a passion, and a bad mentor can kill an interest. Build your team of mentors deliberately, and when you're willing and ready, be one for someone younger than you.
+- **Find multiple mentors.** Rather than searching for one perfect mentor, build a team where each person provides something you need, whether that's a certain skill or specific field knowledge. Mentors can be faculty, staff, or other students. I highly recommend having non-advisor faculty mentors!
 
 ## Getting your first research position
 
