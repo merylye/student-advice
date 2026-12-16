@@ -37,6 +37,11 @@ content:
     type: file
     path: _includes/sources.md
 
+  - name: favorites
+    label: My Favorites page
+    type: file
+    path: favorites.md
+
   - name: library
     label: Library links
     type: file
