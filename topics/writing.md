@@ -58,9 +58,9 @@ Summarize a piece of work in two sentences: the state of the world *before* it, 
 
 ## The writing process
 
+- **Write to think, and start early.** Writing extends your reasoning, and early writing exposes flaws in your thinking while you can still change course ([Blum](https://www.cs.cmu.edu/~mblum/research/pdf/grad.html); [Das](https://medium.com/gt-ups-course/resources-for-academic-writing-in-hci-82a27249cb5f); [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf)).
 - **Outline before you draft.** An outline is cheaper to change than paragraphs and shows you the flow ([Das](https://medium.com/gt-ups-course/resources-for-academic-writing-in-hci-82a27249cb5f); [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf); [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf)). Plan your figures at the outline stage too ([Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf)).
 - **Write regularly.** Block a recurring hour each weekday to write, and show up even when you don't feel like it. With no results yet, draft the methods or related work, or write the discussion as if you had your ideal results. Read well-written work too ([Das](https://medium.com/gt-ups-course/resources-for-academic-writing-in-hci-82a27249cb5f); [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf); [Das, onboarding](https://spud.gitbook.io/onboarding/week-1/two-daily-habits-to-start-now)).
-- **Write early in the project.** Early writing exposes flaws in your thinking while you can still change course ([Das](https://medium.com/gt-ups-course/resources-for-academic-writing-in-hci-82a27249cb5f); [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf)).
 - **Where to start?** There's mixed advice.
   - [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf) starts with the overview.
   - [Das](https://medium.com/gt-ups-course/resources-for-academic-writing-in-hci-82a27249cb5f) outlines the introduction first but writes it last, and starts with the methods when stuck.

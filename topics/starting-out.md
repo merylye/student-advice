@@ -6,7 +6,6 @@ topic: starting-out
 
 - [**Break out of the undergraduate mentality.**](https://cacm.acm.org/blogcacm/ph-d-s-from-the-facultys-perspective) Don't fixate on coursework and grades. The purpose of taking classes is to gain knowledge that you can then apply to your research, so don't get bogged down in trying to get an A. During my PhD orientation, the department head joked, "If you're getting a B+ in a class, you're not spending enough time on research." That being said, you should still _try_ to learn the material in your courses, just don't stress about grades and prioritize your research responsibilities. 
 - **Expect to spend time confused. You're not wasting your time!** Not knowing what you don't know is part of starting out. Most of your early attempts won't work, and part of research is learning what to try next. Ask lots of questions early so you don't spend weeks going in the wrong direction. I like to say "there are stupid questions, but asking them is a rite of passage" (≧ᗜ≦). 
-- **Write to think and to learn.** Writing extends your reasoning, and writing down what you read helps you learn hard material ([Blum](https://www.cs.cmu.edu/~mblum/research/pdf/grad.html)).
 
 ## Getting involved
 
