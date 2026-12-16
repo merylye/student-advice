@@ -89,7 +89,7 @@ For example, Gilbert and Karahalios (CHI 2009) asked: "The existing literature s
 - **Derive questions in order.** Topic leads to problem, problem to goals, goals to specific answerable questions, and questions to method ([Ellis and Levy](http://inform.nu/Articles/Vol11/ISJv11p017-033Ellis486.pdf)).
 - **Generalize from small observations.** Pursue a surprising small finding if it may belong to a larger space, and solve problems as instances of a class ([Qian](https://medium.com/digital-diplomacy/how-to-look-for-ideas-in-computer-science-research-7a3fa6f4696f); [Hamming](https://www.cs.princeton.edu/~jrex/teaching/spring2005/fft/hamming.html)).
 
-William McGuire's [49 heuristics for generating hypotheses](http://www2.psych.ubc.ca/~schaller/528Readings/McGuire1997.pdf) fall into five groups:
+William McGuire's [49 heuristics for generating hypotheses](https://web.archive.org/web/20180430200345/http://www2.psych.ubc.ca/~schaller/528Readings/McGuire1997.pdf) fall into five groups:
 
 - **Notice provocative occurrences.** Explain outliers that break a trend, ask why a familiar trend exists, and collect practitioners' working assumptions as testable propositions.
 - **Simple conceptual analysis.** Account for the opposite of an obvious hypothesis, reverse the direction of causality, push a hypothesis to an extreme, and propose moderators.
