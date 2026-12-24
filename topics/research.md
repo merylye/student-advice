@@ -13,23 +13,23 @@ topic: research
 
 ## Finding problems worth working on
 
-- **Work on important problems.** Important results come from important questions,[^1]<sup>,</sup>[^2] or as Patterson puts it, solve a problem someone cares about.[^3] Start from a real-world problem or puzzle, then ask whether it also matters to academia.
+- **Work on important problems.** Important results come from important questions,[^1][^2] or as Patterson puts it, solve a problem someone cares about.[^3] Start from a real-world problem or puzzle, then ask whether it also matters to academia.
 - **Pick problems you can attack.** A problem is important when you have a reasonable attack on it.[^1] Difficulty and importance are different things, and important work often unifies, connects, or enables other work.[^4]
-- **Ground the problem in the literature.** A research problem is a gap between the current and ideal state with no acceptable solution, documented by several sources. A topic, a hunch, or a yes/no question isn't a research problem on its own.[^5]<sup>,</sup>[^6]
+- **Ground the problem in the literature.** A research problem is a gap between the current and ideal state with no acceptable solution, documented by several sources. A topic, a hunch, or a yes/no question isn't a research problem on its own.[^5][^6]
 - **Something nobody has studied is not automatically worth studying.** Nobody has tested whether you can sit in every chair, and it isn't a useful question. You don't need to study every chair to know a chair will hold your weight.
 - **Don't exaggerate the distance from previous work.** It is very unlikely that nobody has looked into a question worth asking. Name the closest prior work on every dimension and say exactly what you do differently.
 - **Let the justification fall out of the problem.** The gap should be a clear missing space or a consequential difference from previous approaches, not a contrived intersection.
-- **Use idea-generation patterns.** Tabulate papers by assumptions, methods, and data and look for empty cells; extend your own work along new dimensions; apply tools or data only you have; reproduce prior work; mine "future work" sections; talk to practitioners about their pain points.[^7]<sup>,</sup>[^5]<sup>,</sup>[^6]
-- **Read and work across fields.** Mastering a neighboring field others ignore gives you an advantage.[^7]<sup>,</sup>[^4]
-- **Look where others aren't.** Be wary of crowded, fashionable subfields, and look for confused areas that may hide a simplifying idea.[^4]<sup>,</sup>[^2]
+- **Use idea-generation patterns.** Tabulate papers by assumptions, methods, and data and look for empty cells; extend your own work along new dimensions; apply tools or data only you have; reproduce prior work; mine "future work" sections; talk to practitioners about their pain points.[^7][^5][^6]
+- **Read and work across fields.** Mastering a neighboring field others ignore gives you an advantage.[^7][^4]
+- **Look where others aren't.** Be wary of crowded, fashionable subfields, and look for confused areas that may hide a simplifying idea.[^4][^2]
 - **Don't clout chase** or pursue projects with a mindset of doing it before someone else does. High quality research takes time. Aim for work that would still be insightful decades from now.
-- **Keep a running list of big problems.** Hold 10 to 20 important problems in mind and set aside regular time to think about them.[^1]<sup>,</sup>[^4]
-- **Brainstorm every day.** Set aside 15 to 20 minutes daily. Most of your ideas will be average, so the reliable way to find a good one is to generate many and learn which to throw away. Don't judge ideas too early, and keep a journal of ones you can't pursue yet.[^8]<sup>,</sup>[^9]
+- **Keep a running list of big problems.** Hold 10 to 20 important problems in mind and set aside regular time to think about them.[^1][^4]
+- **Brainstorm every day.** Set aside 15 to 20 minutes daily. Most of your ideas will be average, so the reliable way to find a good one is to generate many and learn which to throw away. Don't judge ideas too early, and keep a journal of ones you can't pursue yet.[^8][^9]
 - **How ambitious to be early on?** There's mixed advice.
   - [Nielsen](https://web.archive.org/web/20260824165302/https://michaelnielsen.org/blog/principles-of-effective-research/) advises beginners to work mainly on tractable problems.
   - [Kung](https://www.eecs.harvard.edu/htk/phdadvice/) warns against goals too big to finish.
   - [Hamming](https://www.cs.princeton.edu/~jrex/teaching/spring2005/fft/hamming.html) emphasizes daring to take on important problems.
-- **Talk to experienced people before committing.** Ask senior researchers what remains unresolved, and talk to the audience you hope will care.[^5]<sup>,</sup>[^6]
+- **Talk to experienced people before committing.** Ask senior researchers what remains unresolved, and talk to the audience you hope will care.[^5][^6]
 
 > "People always say to follow your passion and it will lead to the thing you should do. But if you like a lot of different things, it doesn't matter which one you pick, because you'll be happy no matter which you end up with. Do the things you're excited about, and even if you're picking one among many, know that you'll be happy, and you can worry about writing a cohesive narrative onto it later."
 >
@@ -57,21 +57,21 @@ S. Keshav's [three-pass method](https://web.stanford.edu/class/ee384m/Handouts/H
 
 More advice on reading:
 
-- **Write as you read.** Take margin notes, restate ideas in your own words for your future self, and record questions, assumptions, and ideas for future work.[^10]<sup>,</sup>[^2]
-- **Read creatively as well as critically.** Ask what is good in a paper, where else it could apply, and what you would do next. Judging why papers are good or bad builds your own taste.[^10]<sup>,</sup>[^7]
+- **Write as you read.** Take margin notes, restate ideas in your own words for your future self, and record questions, assumptions, and ideas for future work.[^10][^2]
+- **Read creatively as well as critically.** Ask what is good in a paper, where else it could apply, and what you would do next. Judging why papers are good or bad builds your own taste.[^10][^7]
 - **Give hard papers time.** In a new area a paper can take hours. Start early, read slowly, read with a friend, and go to background material when stuck.[^10]
 - **Read a few papers deeply and skim the rest.** Nielsen suggests picking about a dozen key papers a year to read carefully while skimming widely.[^4]
-- **Balance reading with your own thinking.** Hamming warns against absorbing others' solutions before thinking a problem through yourself, and Kung says thinking matters more than reading. Eisner and Keshav put more weight on careful reading.[^1]<sup>,</sup>[^2]
+- **Balance reading with your own thinking.** Hamming warns against absorbing others' solutions before thinking a problem through yourself, and Kung says thinking matters more than reading. Eisner and Keshav put more weight on careful reading.[^1][^2]
 
 ## Searching and managing the literature
 
 - **Ask an expert.** Find people who have already synthesized the literature for you, from the top down (review papers, book chapters) and from the bottom up (one strong paper, expanded outward). Your advisor's papers and what they cite, related work sections, course reading lists, labmates, and the authors themselves are all good starting points, and senior people can name their favorite papers.[^2] Ask your advisor for a starter reading list of core papers in your area and your methods, and work through it in your first month or so. Reading early keeps you from spending a year on a project and then learning from a reviewer that it has been done.[^11]
 - **Turn each search into a question.** Break your area into smaller p's or subquestions first. Each search should be a question, not a cluster of broad ideas.
 - **Track your keywords.** Start from your research question, circle the most important terms, think of synonyms, and collect new keywords from your first pass. Ask scientists in nearby areas what they call it.
-- **Start from a few recent papers and follow citations both ways.** Find three to five recent papers or a survey, read their related-work sections, then follow references backward and citing papers forward until no new work appears.[^12]<sup>,</sup>[^5]
+- **Start from a few recent papers and follow citations both ways.** Find three to five recent papers or a survey, read their related-work sections, then follow references backward and citing papers forward until no new work appears.[^12][^5]
 - **Identify the key people and venues.** Notice which authors recur, check their websites, and browse recent proceedings of the top venues..[^12]
 - **Use existing guides.** Surveys, syllabi, tutorials, textbook chapters, and dissertation literature reviews save time. Eisner suggests reading later explanations of an idea before its original paper.[^10]
-- **Keep a searchable record of what you read**, such as a notes file with a citation at the top of each entry, or a spreadsheet with one row per source and columns for conclusions and your reactions.[^10]<sup>,</sup>[^13] It should support synthesis, not only storage. Write down each paper's key contribution to you, and share the list (with your keywords) with your advisor so they can spot blind spots.
+- **Keep a searchable record of what you read**, such as a notes file with a citation at the top of each entry, or a spreadsheet with one row per source and columns for conclusions and your reactions.[^10][^13] It should support synthesis, not only storage. Write down each paper's key contribution to you, and share the list (with your keywords) with your advisor so they can spot blind spots.
 
 ## Research questions and hypotheses
 
@@ -87,7 +87,7 @@ For example, Gilbert and Karahalios (CHI 2009) asked: "The existing literature s
 - **Test a question against explicit criteria.** Is it interesting, theoretically sound, important, novel, and informative under every plausible outcome?[^6]
 - **Write the argument for your question as claims with evidence.** A short chain of claims, each backed by sources, is quick to revise and easy to get feedback on. Expect readers to ask "says who?" and "based on what?".[^6]
 - **Derive questions in order.** Topic leads to problem, problem to goals, goals to specific answerable questions, and questions to method.[^5]
-- **Generalize from small observations.** Pursue a surprising small finding if it may belong to a larger space, and solve problems as instances of a class.[^7]<sup>,</sup>[^1]
+- **Generalize from small observations.** Pursue a surprising small finding if it may belong to a larger space, and solve problems as instances of a class.[^7][^1]
 
 William McGuire's [49 heuristics for generating hypotheses](https://web.archive.org/web/20180430200345/http://www2.psych.ubc.ca/~schaller/528Readings/McGuire1997.pdf) fall into five groups:
 
@@ -156,9 +156,9 @@ A paper can make more than one contribution, but name the primary one. Artifact 
 
 ## Habits of effective researchers
 
-- **Seek feedback and critics.** Hold project reviews with outsiders and avoid working in isolation.[^3]<sup>,</sup>[^2]
+- **Seek feedback and critics.** Hold project reviews with outsiders and avoid working in isolation.[^3][^2]
 - **Give real feedback on others' early ideas.** If you have concerns about a labmate's idea, say so and explain how it could be better. Agreeing with everything helps no one.[^8]
-- **Surround yourself with stimulating people.** Talk regularly with labmates, attend reading groups, and start one if none exists.[^1]<sup>,</sup>[^4]
+- **Surround yourself with stimulating people.** Talk regularly with labmates, attend reading groups, and start one if none exists.[^1][^4]
 - **Write down a vision.** Decide what kind of researcher you want to become, and aim for a combination of abilities few others have.[^4]
 - **Keep practicing new skills.** Pick courses and internships that stretch you, and watch for complacency, such as when your new ideas don't excite you but look like a safe paper.[^8]
 - **Write to think.** Writing extends your reasoning.[^15]

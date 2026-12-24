@@ -42,7 +42,7 @@ Write a short note on your goals for your first semester, and make each one chec
 - **Bring decisions, not a status list.** Before the meeting, write down the decisions that need to be made to reach your next goal. Sort out which questions need your advisor, which a labmate could answer, and what specific actions you need from your advisor, such as a recommendation letter by a certain date. For each decision, bring a few concrete options for your advisor to choose among.[^2] Send the agenda ahead of time, and save part of the meeting for questions about the program or your career.[^5]
 - **Start with a recap.** Advisors are busy and often don't remember last week's meeting. Open by recapping what you decided last time, and keep running meeting notes for each project in a shared doc.
 - **Keep in regular contact.** Advisors like students who stop by outside scheduled meetings,[^6] and feedback every week or two reduces uncertainty and isolation.[^2] Send regular status reports to your advisor and committee.[^7]
-- **Try first, then ask.** Solve what you can before bringing a problem to your advisor.[^6]<sup>,</sup>[^7]
+- **Try first, then ask.** Solve what you can before bringing a problem to your advisor.[^6][^7]
 - **Follow up.** Busy faculty need reminders and aren't offended by them.[^2]
 - **Ask for the feedback you need**, on theory and methods as well as writing.[^8]
 

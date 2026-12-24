@@ -5,7 +5,7 @@ topic: presenting
 
 ## Structuring a talk
 
-- **Use a short talk to make people want to read the paper.** Give context, motivation, and intuition instead of full detail.[^1]<sup>,</sup>[^2]
+- **Use a short talk to make people want to read the paper.** Give context, motivation, and intuition instead of full detail.[^1][^2]
 - **Fit the talk to the audience.** A research-group talk, a conference talk, and an invited talk have different goals.[^2]
 - **Motivate the question for a diverse audience.** Start with the big P to place the topic in a relatable context, then zoom in to the little p.
 - **Set up your central message early.** When it arrives late, it seems disconnected from everything before it.
@@ -19,12 +19,12 @@ topic: presenting
 
 ## Designing slides
 
-- **Make each slide title state the slide's point.** Informative titles help listeners who drift off, and test whether you understand each slide.[^1]<sup>,</sup>[^2]
-- **Use large type and real figures.** Use large sans-serif fonts, and prefer real figures over text and clip art.[^1]<sup>,</sup>[^2]
-- **Remove clutter:** logos, repeated conference names, decorations, and transitions.[^1]<sup>,</sup>[^2]
+- **Make each slide title state the slide's point.** Informative titles help listeners who drift off, and test whether you understand each slide.[^1][^2]
+- **Use large type and real figures.** Use large sans-serif fonts, and prefer real figures over text and clip art.[^1][^2]
+- **Remove clutter:** logos, repeated conference names, decorations, and transitions.[^1][^2]
 - **Keep text light.** Use highlighting and opacity to direct attention.
 - **Check your colors on the projector.** They can look very different from your laptop.
-- **Don't read your slides.** Explain what matters and how the parts connect.[^1]<sup>,</sup>[^2]
+- **Don't read your slides.** Explain what matters and how the parts connect.[^1][^2]
 - **Outline slides?** There's mixed advice.
   - [Ernst](https://homes.cs.washington.edu/~mernst/advice/giving-talk.html) says never open with one and use one only at major section breaks.
   - [Shewchuk](https://people.eecs.berkeley.edu/~jrs/speaking.html) recommends brief section slides for talks of 30 minutes or more.
@@ -46,8 +46,8 @@ Things people notice when they first watch a recording of themselves:
 
 From the talk guides:
 
-- **Give practice talks to real listeners.** Shewchuk suggests three; Ernst suggests small audiences that mix trusted and skeptical listeners.[^1]<sup>,</sup>[^2]
-- **Stay composed.** If you get flustered, take a drink and continue. Don't announce that you're running out of time.[^1]<sup>,</sup>[^2]
+- **Give practice talks to real listeners.** Shewchuk suggests three; Ernst suggests small audiences that mix trusted and skeptical listeners.[^1][^2]
+- **Stay composed.** If you get flustered, take a drink and continue. Don't announce that you're running out of time.[^1][^2]
 - **Repeat each question before answering it**, and say "I don't know" when you don't.[^2]
 
 <div class="exercise" markdown="1">
@@ -58,19 +58,19 @@ Prepare a two-minute talk on your research, record it, and watch it. Write down 
 
 ## Elevator pitches
 
-- **Prepare a 30- to 60-second version of your research.** Focus on your goals and why the work excites you, and leave out technical details.[^3]<sup>,</sup>[^4] Try different hooks and frames, and aim to create a knowledge gap that makes the listener ask a question.
-- **Make versions for different audiences:** experts in your subfield, your broader field, and the general public. Rehearse until it comes without effort.[^3]<sup>,</sup>[^4]
+- **Prepare a 30- to 60-second version of your research.** Focus on your goals and why the work excites you, and leave out technical details.[^3][^4] Try different hooks and frames, and aim to create a knowledge gap that makes the listener ask a question.
+- **Make versions for different audiences:** experts in your subfield, your broader field, and the general public. Rehearse until it comes without effort.[^3][^4]
 - **Connect your pitch to the other person's.** When someone tells you their work, start yours with a specific connection ("I also look at how people learn, but in the context of interface design"), not "I also do HCI research."
 
 ## Conferences and networking
 
 - **Talk to people.** While search engines and AI are useful for brainstorming and querying knowledge, field experts offer independent, nuanced perspectives you won't find elsewhere. Research involves much more socializing than most of us anticipated, and meeting new people may turn out to be the most enjoyable part.
-- **Skip some talks to make room for conversations.** Much of a conference's value is in hallway conversations, meals, and dinners, and overscheduling leads to burnout.[^4]<sup>,</sup>[^5]
-- **Use questions as openers.** Ask speakers questions after their talks, ask basic questions at posters, and talk to strangers at lunch.[^4]<sup>,</sup>[^5]
+- **Skip some talks to make room for conversations.** Much of a conference's value is in hallway conversations, meals, and dinners, and overscheduling leads to burnout.[^4][^5]
+- **Use questions as openers.** Ask speakers questions after their talks, ask basic questions at posters, and talk to strangers at lunch.[^4][^5]
 - **Prioritize peers.** Your most lasting connections are often with people at your own career stage, and accepting their invitations introduces you to others.[^4]
-- **Prepare and follow up.** Before the event, pick people to meet and read their work. Within a few days afterward, email new contacts and mention specific ideas you discussed.[^6]<sup>,</sup>[^5]
+- **Prepare and follow up.** Before the event, pick people to meet and read their work. Within a few days afterward, email new contacts and mention specific ideas you discussed.[^6][^5]
 - **Take breaks**, especially if you're an introvert.[^4]
-- **Explore outside your area.** Attend a tutorial (a crash course for non-experts) or a workshop on an unfamiliar topic.[^4]<sup>,</sup>[^5]
+- **Explore outside your area.** Attend a tutorial (a crash course for non-experts) or a workshop on an unfamiliar topic.[^4][^5]
 - **Organizing a workshop takes months and a team.** Start about seven months ahead with at least two co-organizers, recruit speakers before the proposal deadline, keep backup reviewers and speakers, and start fundraising as soon as you're accepted.[^7]
 
 [^1]: [Shewchuk](https://people.eecs.berkeley.edu/~jrs/speaking.html)

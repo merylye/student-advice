@@ -15,8 +15,8 @@ topic: starting-out
 
 ## How to get a research position
 
-- **Talk to professors directly.** Ask questions after class or in office hours, go to research talks, and ask to join labs whose work excites you. A few completed classes in the area make you a stronger candidate.[^1]<sup>,</sup>[^2]<sup>,</sup>[^3]<sup>,</sup>[^4]
-- **Use courses as an entry point.** Take project-based and graduate-level courses, and consider turning a course project into research with that professor.[^2]<sup>,</sup>[^4]
+- **Talk to professors directly.** Ask questions after class or in office hours, go to research talks, and ask to join labs whose work excites you. A few completed classes in the area make you a stronger candidate.[^1][^2][^3][^4]
+- **Use courses as an entry point.** Take project-based and graduate-level courses, and consider turning a course project into research with that professor.[^2][^4]
 - **Apply for funded summer research.** Look into NSF REUs and your university's undergraduate research funding.
 - **Make time during the year.** Aim to work a few hours a week with a professor across a full academic year, and consider a lighter course load if you can still graduate on time.[^1]
 
@@ -34,10 +34,10 @@ A quick way to understand any paper, including your own project, is to answer fi
 
 A PhD is a job where you are trained to become an independent researcher.
 
-- **Try research before deciding.** Doing research is the best way to learn whether you like it, ideally alongside an internship or job in your field so you can compare.[^1]<sup>,</sup>[^4]
+- **Try research before deciding.** Doing research is the best way to learn whether you like it, ideally alongside an internship or job in your field so you can compare.[^1][^4]
 - **Talk to people in industry and research.** Ask professors, PhD students, and friends in industry what they like and dislike about their work.[^1]
-- **Know your reason.** A PhD requires caring about a topic enough to generate your own questions, and a strong reason helps you persist through rejected papers and the mid-PhD slump. If you are unsure, working in industry first is fine.[^1]<sup>,</sup>[^5]<sup>,</sup>[^6]
-- **Funding exists.** CS PhDs in the US are usually fully funded with tuition and a stipend. Plan for about five to six years.[^1]<sup>,</sup>[^5]<sup>,</sup>[^4]
+- **Know your reason.** A PhD requires caring about a topic enough to generate your own questions, and a strong reason helps you persist through rejected papers and the mid-PhD slump. If you are unsure, working in industry first is fine.[^1][^5][^6]
+- **Funding exists.** CS PhDs in the US are usually fully funded with tuition and a stipend. Plan for about five to six years.[^1][^5][^4]
 - **Should you do a master's first?** There's mixed advice.
   - [Stanford CS](https://web.archive.org/web/20230328020500/https://cs.stanford.edu/degrees/phd/PhD/GraduateSchoolAdvice.pdf) says an MS "isn't required!" and recommends applying straight to the PhD if you want research.
   - [Krishnamurthi](https://parentheticallyspeaking.org/articles/us-cs-phd-faq/) suggests a research-track master's if your CS background is weak or you want to test research first.

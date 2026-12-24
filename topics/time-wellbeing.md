@@ -34,11 +34,11 @@ topic: time-wellbeing
 - **Separate urgent from important.** Put research ahead of lower-value tasks.[^2] Das suggests picking three tasks each morning, two for research and one for everything else, and dropping tasks that are neither urgent nor important.[^1]
 - **Tasks are not equal, mentally.** A new draft, a revision, debugging, and processing email each take a different kind of energy. Plan your day around that.
 - **Block out time before and after meetings and classes** to think things through.
-- **Plan the year.** Map deadlines, venues, and milestones; update your CV and website; and meet your committee at least once a year.[^3]<sup>,</sup>[^2]
+- **Plan the year.** Map deadlines, venues, and milestones; update your CV and website; and meet your committee at least once a year.[^3][^2]
 
 ## Habits and productivity
 
-- **Make the productive choice the easy one.** Set up your workspace and devices so working is the easiest option. Work on campus, block distracting sites, and keep reminders where your triggers happen.[^4]<sup>,</sup>[^5] Make your most frequent tasks the fastest ones.[^6]
+- **Make the productive choice the easy one.** Set up your workspace and devices so working is the easiest option. Work on campus, block distracting sites, and keep reminders where your triggers happen.[^4][^5] Make your most frequent tasks the fastest ones.[^6]
 - **Measure before you change.** Track a habit (when, where, with whom, what emotion) before trying to change it.[^5] A simple sheet works, with columns for the date, time spent, and whether you met your goal (0 or 1).[^7] Do a time audit if your priorities seem off.[^2]
 - **Batch email and turn off notifications.** Check email at set times, and turn answers you repeat into a post you can link.[^4]
 - **Start small and plan in actions.** Write specific actions and if/when-then rules, and begin with a minimal version you can keep during stressful weeks. After a lapse, forgive yourself and adjust the plan.[^5]
@@ -53,7 +53,7 @@ topic: time-wellbeing
   - [Matt Might](https://matt.might.net/articles/productivity-tips-hints-hacks-tricks-for-grad-students-academics/) favors submitting good-enough work and publishing in stages.
   - [Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf) warn against submitting weak work, since "there is always another deadline around the corner," and favor a few strong papers over many weak ones.
   - [Karpathy](https://karpathy.github.io/2016/09/07/phd/) also warns against slicing one project into many small papers.
-- **Pace yourself.** A paper a year earlier or later matters little over a career, CS PhDs often take five to six years, and there's no pressure for a first-year paper.[^10]<sup>,</sup>[^2] Das judges progress by submissions rather than acceptances; one new submission a year is on track, and two is very good.[^11]
+- **Pace yourself.** A paper a year earlier or later matters little over a career, CS PhDs often take five to six years, and there's no pressure for a first-year paper.[^10][^2] Das judges progress by submissions rather than acceptances; one new submission a year is on track, and two is very good.[^11]
 
 ## Saying no
 
@@ -65,28 +65,28 @@ topic: time-wellbeing
 
 ## Failure and rejection
 
-- **Expect most ideas to fail.** You may work for months without clear progress.[^13]<sup>,</sup>[^14]<sup>,</sup>[^2]
-- **Most papers get rejected.** Acceptance rates at good venues run roughly 8 to 25%, and review outcomes involve chance.[^14]<sup>,</sup>[^10]<sup>,</sup>[^15]
-- **Let yourself feel bad, then use the feedback.** Don't take reviews personally; treat them as a guide for revision.[^10]<sup>,</sup>[^15]
-- **Focus on process.** Judge yourself by doing good work and by what you can control, instead of by acceptances or awards. Enjoy it, since it's where you spend most of your time.[^10]<sup>,</sup>[^15]
-- **Keep showing up.** Might and Yang argue that persistence matters more than brilliance.[^14]<sup>,</sup>[^9]
+- **Expect most ideas to fail.** You may work for months without clear progress.[^13][^14][^2]
+- **Most papers get rejected.** Acceptance rates at good venues run roughly 8 to 25%, and review outcomes involve chance.[^14][^10][^15]
+- **Let yourself feel bad, then use the feedback.** Don't take reviews personally; treat them as a guide for revision.[^10][^15]
+- **Focus on process.** Judge yourself by doing good work and by what you can control, instead of by acceptances or awards. Enjoy it, since it's where you spend most of your time.[^10][^15]
+- **Keep showing up.** Might and Yang argue that persistence matters more than brilliance.[^14][^9]
 - **Learn from what went wrong.** Write down what failed, why, and what you'd change, and talk to your advisor when persistent failure suggests it's time to change course.[^2]
 
 ## Expect it to be hard
 
-- **Do a lot of work early.** Your early work will disappoint you, and doing a lot of it is how it improves.[^16]<sup>,</sup>[^17]
-- **Drop perfectionism.** "Good enough" beats "perfect".[^18] Write rough first drafts and prototypes.[^19]<sup>,</sup>[^17] Jean Yang learned that a paper can do much less than her first one and still be publishable.[^20]
-- **Scope the dissertation.** Aim for a manageable contribution, keep it narrow, and save other ideas for later.[^18]<sup>,</sup>[^21]
+- **Do a lot of work early.** Your early work will disappoint you, and doing a lot of it is how it improves.[^16][^17]
+- **Drop perfectionism.** "Good enough" beats "perfect".[^18] Write rough first drafts and prototypes.[^19][^17] Jean Yang learned that a paper can do much less than her first one and still be publishable.[^20]
+- **Scope the dissertation.** Aim for a manageable contribution, keep it narrow, and save other ideas for later.[^18][^21]
 - **Persist before switching.** Give a project three to nine months before switching, and switch if it has stalled for a year.[^17]
 
 ## Imposter syndrome and comparison
 
-- **Almost everyone feels this.** Tenured professors and successful researchers describe the same feelings.[^15]<sup>,</sup>[^22]
-- **Stop comparing yourself to peers.** You see your own failures and others' successes. Compare your progress with your advisor's expectations instead.[^15]<sup>,</sup>[^2]
+- **Almost everyone feels this.** Tenured professors and successful researchers describe the same feelings.[^15][^22]
+- **Stop comparing yourself to peers.** You see your own failures and others' successes. Compare your progress with your advisor's expectations instead.[^15][^2]
 - **Keep a list of what you've done.** When you feel you aren't doing enough, review a list of accomplishments that wouldn't have happened without you,[^12] or keep a daily note of small wins.[^23]
 - **Reject the genius myth.** Discipline and finishing work matter more than raw intelligence, and the myth favors people who "look smart".[^9]
-- **Make your struggles visible.** Hiding insecurity can hold you back (Amy Ko didn't advocate for herself on the job market) and leaves others feeling alone. Talk with colleagues, especially on days you feel like a fake.[^22]<sup>,</sup>[^15]
-- **Speak up for others.** Challenge elitist or exclusionary remarks, and acknowledge the role of luck and mentors in your own path.[^22]<sup>,</sup>[^9]
+- **Make your struggles visible.** Hiding insecurity can hold you back (Amy Ko didn't advocate for herself on the job market) and leaves others feeling alone. Talk with colleagues, especially on days you feel like a fake.[^22][^15]
+- **Speak up for others.** Challenge elitist or exclusionary remarks, and acknowledge the role of luck and mentors in your own path.[^22][^9]
 
 ## Taking care of yourself
 

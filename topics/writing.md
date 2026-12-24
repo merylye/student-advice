@@ -31,9 +31,9 @@ Jacob Wobbrock's [annotated CHI paper template](https://faculty.washington.edu/w
 
 ## Telling the story
 
-- **Find one main theme.** If you can't summarize the paper in one simple sentence, the story isn't clear yet.[^1]<sup>,</sup>[^2]
+- **Find one main theme.** If you can't summarize the paper in one simple sentence, the story isn't clear yet.[^1][^2]
 - **State the problem precisely.** Set up a clear gap or a method that fails.[^1]
-- **Order by logic, not chronology.** Don't narrate the project in the order you did it.[^1]<sup>,</sup>[^3]
+- **Order by logic, not chronology.** Don't narrate the project in the order you did it.[^1][^3]
 - **Motivate each component.** Introduce each piece through the challenge it solves, and explain why you made each choice.[^2] Results should "make a point".[^3]
 - **Report results plainly.** A p = 0.43 is not "trending towards significance".[^4]
 - **Write a full discussion.** Discussions are often too short.[^1]
@@ -46,25 +46,25 @@ Summarize a piece of work in two sentences: the state of the world *before* it, 
 
 ## Clarity for the reader
 
-- **Assume the reader knows little.** Guide them step by step, and favor clarity over elegant prose.[^2]<sup>,</sup>[^3]
-- **Use short, plain sentences**, one idea per sentence.[^2]<sup>,</sup>[^3]<sup>,</sup>[^5]
-- **Preview, then deliver.** Tell readers what you will tell them, and open each section with its key points.[^6]<sup>,</sup>[^2]
+- **Assume the reader knows little.** Guide them step by step, and favor clarity over elegant prose.[^2][^3]
+- **Use short, plain sentences**, one idea per sentence.[^2][^3][^5]
+- **Preview, then deliver.** Tell readers what you will tell them, and open each section with its key points.[^6][^2]
 - **Repetition: yes or no?** There's mixed advice.
   - [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf) says to repeat important points.
   - [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf) says "Repeat NO, develop YES."
-- **Keep terms and notation consistent.** Durand suggests writing a private glossary to force precise definitions.[^6]<sup>,</sup>[^2]
-- **Make figures self-contained.** Captions should make sense without the text, and figures should appear near where they're cited.[^2]<sup>,</sup>[^3]
-- **Cut words.** Write "we found" instead of "in this paper, we have found," and drop "Note that".[^2]<sup>,</sup>[^3]
+- **Keep terms and notation consistent.** Durand suggests writing a private glossary to force precise definitions.[^6][^2]
+- **Make figures self-contained.** Captions should make sense without the text, and figures should appear near where they're cited.[^2][^3]
+- **Cut words.** Write "we found" instead of "in this paper, we have found," and drop "Note that".[^2][^3]
 
 ## The writing process
 
-- **Outline before you draft.** An outline is cheaper to change than paragraphs and shows you the flow.[^4]<sup>,</sup>[^2]<sup>,</sup>[^3] Plan your figures at the outline stage too.[^2]
-- **Write regularly.** Block a recurring hour each weekday to write, and show up even when you don't feel like it. With no results yet, draft the methods or related work, or write the discussion as if you had your ideal results. Read well-written work too.[^4]<sup>,</sup>[^3]<sup>,</sup>[^7]
-- **Write early in the project.** Early writing exposes flaws in your thinking while you can still change course.[^4]<sup>,</sup>[^2]
+- **Outline before you draft.** An outline is cheaper to change than paragraphs and shows you the flow.[^4][^2][^3] Plan your figures at the outline stage too.[^2]
+- **Write regularly.** Block a recurring hour each weekday to write, and show up even when you don't feel like it. With no results yet, draft the methods or related work, or write the discussion as if you had your ideal results. Read well-written work too.[^4][^3][^7]
+- **Write early in the project.** Early writing exposes flaws in your thinking while you can still change course.[^4][^2]
 - **Where to start?** There's mixed advice.
   - [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf) starts with the overview.
   - [Das](https://medium.com/gt-ups-course/resources-for-academic-writing-in-hci-82a27249cb5f) outlines the introduction first but writes it last, and starts with the methods when stuck.
-- **Expect to rewrite.** Delete and redo sections, and let drafts sit before rereading.[^2]<sup>,</sup>[^3]
+- **Expect to rewrite.** Delete and redo sections, and let drafts sit before rereading.[^2][^3]
 - **Get outside readers.** Ask non-authors to read drafts, and read your work aloud. Early feedback should target scope and approach; later feedback should target exposition.[^2]
 
 ## Sharing your work publicly
