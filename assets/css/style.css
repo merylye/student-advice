@@ -233,4 +233,7 @@ a.footnote:hover { text-decoration: underline; }
 .footnotes li p { margin: 0; }
 .footnotes a.reversefootnote { text-decoration: none; font-weight: 500; }
 .footnotes a.reversefootnote ~ a.reversefootnote { display: none; }
-.footnotes::before { content: "Sources"; display: block; font-weight: 700; color: var(--ink); font-size: 15px; margin-bottom: 8px; }
+.footnotes::before { content: none; }
+details.sources { margin-top: 48px; padding-top: 14px; border-top: 1px solid rgba(59,42,36,0.18); }
+details.sources summary { cursor: pointer; font-weight: 700; font-size: 15px; color: var(--ink); }
+details.sources .footnotes { margin-top: 10px; padding-top: 0; border-top: 0; }
