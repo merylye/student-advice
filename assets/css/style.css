@@ -217,3 +217,5 @@ select.chip { padding-right: 28px; }
   .group-head h2 { font-size: 28px; }
   .topic-links { columns: 1; }
 }
+
+.resources-line { margin: 0; font-size: 18px; }
