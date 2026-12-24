@@ -228,3 +228,5 @@ a.footnote { font-weight: 700; text-decoration: none; padding: 0 1px; }
 .footnotes li { margin: 0 0 4px; }
 .footnotes li p { margin: 0; }
 .footnotes a.reversefootnote { text-decoration: none; font-weight: 500; }
+.footnotes a.reversefootnote ~ a.reversefootnote { display: none; }
+.footnotes::before { content: "Sources"; display: block; font-weight: 700; color: var(--ink); font-size: 15px; margin-bottom: 8px; }
