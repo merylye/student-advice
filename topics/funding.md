@@ -5,9 +5,9 @@ topic: funding
 
 ## Why and when to apply
 
-- **Fellowships give you freedom.** Funding that follows you frees you from TA duties and grant-specific work, and widens your choice of thesis topic ([Strouse](https://djstrouse.com/guide-to-applying-to-us-science-phd-programs-and-fellowships)).
-- **Start at least two months before the deadline**, and update your CV before you write. The NSF GRFP deadline usually falls in October or November, earlier than most grad school deadlines ([Strouse](https://djstrouse.com/guide-to-applying-to-us-science-phd-programs-and-fellowships); [Liu](http://www.christineliuart.com/writing/2018/8/31/advice-for-applying-to-the-nsf-grfp)). Check current dates.
-- **Know the options.** Major US fellowships include NSF GRFP, Ford, NDSEG, DOE CSGF, and Hertz ([Strouse](https://djstrouse.com/guide-to-applying-to-us-science-phd-programs-and-fellowships)). Federal awards generally can't be combined.
+- **Fellowships give you freedom.** Funding that follows you frees you from TA duties and grant-specific work, and widens your choice of thesis topic.[^1]
+- **Start at least two months before the deadline**, and update your CV before you write. The NSF GRFP deadline usually falls in October or November, earlier than most grad school deadlines.[^1]<sup>,</sup>[^2] Check current dates.
+- **Know the options.** Major US fellowships include NSF GRFP, Ford, NDSEG, DOE CSGF, and Hertz.[^1] Federal awards generally can't be combined.
 - **Check eligibility in the current program solicitation.** GRFP rules about who can apply and how many times have changed over the years, and older guides conflict.
 
 ## Writing a fellowship proposal
@@ -28,15 +28,15 @@ Write a paragraph about what drives your interest in research: an experience, a 
 
 ## Using the review criteria (NSF GRFP)
 
-- **Read the program solicitation first.** Formatting errors can get an application rejected without review. Keep the instructions beside your draft as you edit ([Safavi](https://tsafavi.github.io/nsf-grfp.html); [Liu](http://www.christineliuart.com/writing/2018/8/31/advice-for-applying-to-the-nsf-grfp)).
-- **Address Intellectual Merit and Broader Impacts explicitly**, with headers for both in each essay ([Safavi](https://tsafavi.github.io/nsf-grfp.html); [Lang](https://www.alexhunterlang.com/nsf-fellowship); [Liu](http://www.christineliuart.com/writing/2018/8/31/advice-for-applying-to-the-nsf-grfp)).
-- **Make Broader Impacts concrete and personal.** Describe specific outreach, teaching, mentoring, or public communication and your role in it. Every guide treats this as central ([Strouse](https://djstrouse.com/guide-to-applying-to-us-science-phd-programs-and-fellowships); [URI Graduate Writing Center](https://web.uri.edu/graduate-writing-center/tips-for-the-nsf-grfp-application/); [Safavi](https://tsafavi.github.io/nsf-grfp.html); [Liu](http://www.christineliuart.com/writing/2018/8/31/advice-for-applying-to-the-nsf-grfp)).
+- **Read the program solicitation first.** Formatting errors can get an application rejected without review. Keep the instructions beside your draft as you edit.[^3]<sup>,</sup>[^2]
+- **Address Intellectual Merit and Broader Impacts explicitly**, with headers for both in each essay.[^3]<sup>,</sup>[^4]<sup>,</sup>[^2]
+- **Make Broader Impacts concrete and personal.** Describe specific outreach, teaching, mentoring, or public communication and your role in it. Every guide treats this as central.[^1]<sup>,</sup>[^5]<sup>,</sup>[^3]<sup>,</sup>[^2]
 
 ## The research proposal
 
-- **Propose something concrete you know well**, feasible in about three years. Reviewers assess your knowledge and clarity, and you aren't bound to carry out the exact plan ([Strouse](https://djstrouse.com/guide-to-applying-to-us-science-phd-programs-and-fellowships); [Liu](http://www.christineliuart.com/writing/2018/8/31/advice-for-applying-to-the-nsf-grfp); [Lang](https://www.alexhunterlang.com/nsf-fellowship)).
-- **Show novelty, rigor, and self-critique.** Confirm the question is open, state a hypothesis and two or three independent aims, explain your methods and what each outcome would mean, and acknowledge limitations ([Liu](http://www.christineliuart.com/writing/2018/8/31/advice-for-applying-to-the-nsf-grfp); [Safavi](https://tsafavi.github.io/nsf-grfp.html)).
-- **Write for a general science reader** who knows your field but not your subfield ([Lang](https://www.alexhunterlang.com/nsf-fellowship)).
+- **Propose something concrete you know well**, feasible in about three years. Reviewers assess your knowledge and clarity, and you aren't bound to carry out the exact plan.[^1]<sup>,</sup>[^2]<sup>,</sup>[^4]
+- **Show novelty, rigor, and self-critique.** Confirm the question is open, state a hypothesis and two or three independent aims, explain your methods and what each outcome would mean, and acknowledge limitations.[^2]<sup>,</sup>[^3]
+- **Write for a general science reader** who knows your field but not your subfield.[^4]
 - **Figures?** There's mixed advice.
   - [URI](https://web.uri.edu/graduate-writing-center/tips-for-the-nsf-grfp-application/) advises one relevant figure because space is limited.
   - [Safavi](https://tsafavi.github.io/nsf-grfp.html) says "Don't be afraid to use figures."
@@ -44,8 +44,8 @@ Write a paragraph about what drives your interest in research: an experience, a 
 
 ## The personal statement
 
-- **Tell a story with evidence.** Use concrete examples instead of adjectives about yourself, organize around a theme, and avoid clichéd openings ([Liu](http://www.christineliuart.com/writing/2018/8/31/advice-for-applying-to-the-nsf-grfp); [URI](https://web.uri.edu/graduate-writing-center/tips-for-the-nsf-grfp-application/)).
-- **Don't undersell yourself.** Bold key results, awards, and contributions for busy reviewers, and use clear topic sentences ([Safavi](https://tsafavi.github.io/nsf-grfp.html); [Liu](http://www.christineliuart.com/writing/2018/8/31/advice-for-applying-to-the-nsf-grfp)).
+- **Tell a story with evidence.** Use concrete examples instead of adjectives about yourself, organize around a theme, and avoid clichéd openings.[^2]<sup>,</sup>[^5]
+- **Don't undersell yourself.** Bold key results, awards, and contributions for busy reviewers, and use clear topic sentences.[^3]<sup>,</sup>[^2]
 - **How much research to include?** There's mixed advice.
   - [URI](https://web.uri.edu/graduate-writing-center/tips-for-the-nsf-grfp-application/) says the personal statement should focus on you, with research mentioned to show qualifications.
   - [Strouse](https://djstrouse.com/guide-to-applying-to-us-science-phd-programs-and-fellowships) and [Safavi](https://tsafavi.github.io/nsf-grfp.html) put more weight on research.
@@ -56,7 +56,7 @@ Write a paragraph about what drives your interest in research: an experience, a 
 
 ### Stipends
 
-- **Compare stipends against cost of living.** [PhD Stipends](https://www.phdstipends.com) collects thousands of self-reported stipends by school and department. Pair it with the [MIT Living Wage Calculator](https://livingwage.mit.edu) for the city. A 2022 analysis that combined the two found MIT's stipends fell around the 80th percentile once adjusted for cost of living, so a higher stipend can buy less in an expensive city ([Stipends analysis](https://web.mit.edu/julianst/www/phdstipends/stipends.html)).
+- **Compare stipends against cost of living.** [PhD Stipends](https://www.phdstipends.com) collects thousands of self-reported stipends by school and department. Pair it with the [MIT Living Wage Calculator](https://livingwage.mit.edu) for the city. A 2022 analysis that combined the two found MIT's stipends fell around the 80th percentile once adjusted for cost of living, so a higher stipend can buy less in an expensive city.[^6]
 - **Self-reported data is noisy.** Treat these numbers as a starting point, and confirm the current stipend, summer funding, and fees with the program and its students during visits.
 
 ### Money
@@ -70,9 +70,20 @@ David Andersen's [advice on finances for CS PhD students](https://da-data.blogsp
 
 ### Conference travel
 
-- **Volunteer.** CHI's student volunteers get conference registration waived plus breakfast and lunch on site, in exchange for about 20 hours of work. Undergraduate, master's, and PhD students are eligible. Most spots are filled by lottery through the [CHISV system](https://new.chisv.org), which opens months before the conference. Housing and travel are not covered ([CHI 2026 call for SVs](https://chi2026.acm.org/2025/10/16/call-for-svs/)). Many other ACM conferences run similar programs.
-- **Apply for SIGCHI's Gary Marsden Travel Awards.** Students, early-career researchers, and people facing financial hardship or lacking institutional support can apply. The award covers registration and reimburses travel costs after the conference, and applications are judged on financial need and benefit to you. There are seven deadlines a year (the 9th of January, February, March, May, July, September, and November), and you must apply more than a month before the conference ([SIGCHI](https://sigchi.org/resources/gary-marsden-travel-awards)).
+- **Volunteer.** CHI's student volunteers get conference registration waived plus breakfast and lunch on site, in exchange for about 20 hours of work. Undergraduate, master's, and PhD students are eligible. Most spots are filled by lottery through the [CHISV system](https://new.chisv.org), which opens months before the conference. Housing and travel are not covered.[^7] Many other ACM conferences run similar programs.
+- **Apply for SIGCHI's Gary Marsden Travel Awards.** Students, early-career researchers, and people facing financial hardship or lacking institutional support can apply. The award covers registration and reimburses travel costs after the conference, and applications are judged on financial need and benefit to you. There are seven deadlines a year (the 9th of January, February, March, May, July, September, and November), and you must apply more than a month before the conference.[^8]
 - **Look for conference-specific student travel grants.** Many conferences, such as ICWSM and CSCW, announce their own student travel grants on their websites, often with deadlines well before the event.
-- **Attend funded workshops.** The CRA-WP Grad Cohort Workshop is free for master's and PhD students in computing at North American institutions, and reimburses airfare, ground transport, meals, and a shared hotel room. Priority goes to first-time attendees. It covers finding a research topic, publishing, working with your advisor, and careers. Applications open in the fall ([CRA-WP](https://cra.org/cra-wp/grad-cohort-workshops/)).
-- **Check your university and department.** Many schools fund student conference travel separately from research grants. At CMU, for example, the Graduate Student Assembly runs conference funding, and Scholarly Project Funding gives $750 for research costs such as datasets, software, participant fees, and research travel, excluding conference travel ([CMU](https://www.cmu.edu/graduate/funding/research-grants.html)).
+- **Attend funded workshops.** The CRA-WP Grad Cohort Workshop is free for master's and PhD students in computing at North American institutions, and reimburses airfare, ground transport, meals, and a shared hotel room. Priority goes to first-time attendees. It covers finding a research topic, publishing, working with your advisor, and careers. Applications open in the fall.[^9]
+- **Check your university and department.** Many schools fund student conference travel separately from research grants. At CMU, for example, the Graduate Student Assembly runs conference funding, and Scholarly Project Funding gives $750 for research costs such as datasets, software, participant fees, and research travel, excluding conference travel.[^10]
 - **Plan for reimbursement delays.** Most travel funding pays you back weeks after the trip, so you may need to cover airfare and hotels upfront. Some programs, including SIGCHI's awards and CRA-WP, can pay costs in advance if you ask.
+
+[^1]: [Strouse](https://djstrouse.com/guide-to-applying-to-us-science-phd-programs-and-fellowships)
+[^2]: [Liu](http://www.christineliuart.com/writing/2018/8/31/advice-for-applying-to-the-nsf-grfp)
+[^3]: [Safavi](https://tsafavi.github.io/nsf-grfp.html)
+[^4]: [Lang](https://www.alexhunterlang.com/nsf-fellowship)
+[^5]: [URI Graduate Writing Center](https://web.uri.edu/graduate-writing-center/tips-for-the-nsf-grfp-application/)
+[^6]: [Stipends analysis](https://web.mit.edu/julianst/www/phdstipends/stipends.html)
+[^7]: [CHI 2026 call for SVs](https://chi2026.acm.org/2025/10/16/call-for-svs/)
+[^8]: [SIGCHI](https://sigchi.org/resources/gary-marsden-travel-awards)
+[^9]: [CRA-WP](https://cra.org/cra-wp/grad-cohort-workshops/)
+[^10]: [CMU](https://www.cmu.edu/graduate/funding/research-grants.html)

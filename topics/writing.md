@@ -31,12 +31,12 @@ Jacob Wobbrock's [annotated CHI paper template](https://faculty.washington.edu/w
 
 ## Telling the story
 
-- **Find one main theme.** If you can't summarize the paper in one simple sentence, the story isn't clear yet ([Clemens, LSE Impact Blog](https://blogs.lse.ac.uk/impactofsocialsciences/2018/05/21/writing-a-page-turner-how-to-tell-a-story-in-your-scientific-paper/); [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf)).
-- **State the problem precisely.** Set up a clear gap or a method that fails ([Clemens](https://blogs.lse.ac.uk/impactofsocialsciences/2018/05/21/writing-a-page-turner-how-to-tell-a-story-in-your-scientific-paper/)).
-- **Order by logic, not chronology.** Don't narrate the project in the order you did it ([Clemens](https://blogs.lse.ac.uk/impactofsocialsciences/2018/05/21/writing-a-page-turner-how-to-tell-a-story-in-your-scientific-paper/); [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf)).
-- **Motivate each component.** Introduce each piece through the challenge it solves, and explain why you made each choice ([Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf)). Results should "make a point" ([Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf)).
-- **Report results plainly.** A p = 0.43 is not "trending towards significance" ([Das](https://medium.com/gt-ups-course/resources-for-academic-writing-in-hci-82a27249cb5f)).
-- **Write a full discussion.** Discussions are often too short ([Clemens](https://blogs.lse.ac.uk/impactofsocialsciences/2018/05/21/writing-a-page-turner-how-to-tell-a-story-in-your-scientific-paper/)).
+- **Find one main theme.** If you can't summarize the paper in one simple sentence, the story isn't clear yet.[^1]<sup>,</sup>[^2]
+- **State the problem precisely.** Set up a clear gap or a method that fails.[^1]
+- **Order by logic, not chronology.** Don't narrate the project in the order you did it.[^1]<sup>,</sup>[^3]
+- **Motivate each component.** Introduce each piece through the challenge it solves, and explain why you made each choice.[^2] Results should "make a point".[^3]
+- **Report results plainly.** A p = 0.43 is not "trending towards significance".[^4]
+- **Write a full discussion.** Discussions are often too short.[^1]
 
 <div class="exercise" markdown="1">
 ### Exercise: Before → Then
@@ -46,29 +46,38 @@ Summarize a piece of work in two sentences: the state of the world *before* it, 
 
 ## Clarity for the reader
 
-- **Assume the reader knows little.** Guide them step by step, and favor clarity over elegant prose ([Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf); [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf)).
-- **Use short, plain sentences**, one idea per sentence ([Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf); [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf); [Das](https://sauvik-das.medium.com/the-day-you-became-an-academic-writer-2706ae01b2d1)).
-- **Preview, then deliver.** Tell readers what you will tell them, and open each section with its key points ([Bertsekas](http://www.mit.edu/~dimitrib/Ten_Rules.html); [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf)).
+- **Assume the reader knows little.** Guide them step by step, and favor clarity over elegant prose.[^2]<sup>,</sup>[^3]
+- **Use short, plain sentences**, one idea per sentence.[^2]<sup>,</sup>[^3]<sup>,</sup>[^5]
+- **Preview, then deliver.** Tell readers what you will tell them, and open each section with its key points.[^6]<sup>,</sup>[^2]
 - **Repetition: yes or no?** There's mixed advice.
   - [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf) says to repeat important points.
   - [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf) says "Repeat NO, develop YES."
-- **Keep terms and notation consistent.** Durand suggests writing a private glossary to force precise definitions ([Bertsekas](http://www.mit.edu/~dimitrib/Ten_Rules.html); [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf)).
-- **Make figures self-contained.** Captions should make sense without the text, and figures should appear near where they're cited ([Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf); [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf)).
-- **Cut words.** Write "we found" instead of "in this paper, we have found," and drop "Note that" ([Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf); [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf)).
+- **Keep terms and notation consistent.** Durand suggests writing a private glossary to force precise definitions.[^6]<sup>,</sup>[^2]
+- **Make figures self-contained.** Captions should make sense without the text, and figures should appear near where they're cited.[^2]<sup>,</sup>[^3]
+- **Cut words.** Write "we found" instead of "in this paper, we have found," and drop "Note that".[^2]<sup>,</sup>[^3]
 
 ## The writing process
 
-- **Outline before you draft.** An outline is cheaper to change than paragraphs and shows you the flow ([Das](https://medium.com/gt-ups-course/resources-for-academic-writing-in-hci-82a27249cb5f); [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf); [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf)). Plan your figures at the outline stage too ([Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf)).
-- **Write regularly.** Block a recurring hour each weekday to write, and show up even when you don't feel like it. With no results yet, draft the methods or related work, or write the discussion as if you had your ideal results. Read well-written work too ([Das](https://medium.com/gt-ups-course/resources-for-academic-writing-in-hci-82a27249cb5f); [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf); [Das, onboarding](https://spud.gitbook.io/onboarding/week-1/two-daily-habits-to-start-now)).
-- **Write early in the project.** Early writing exposes flaws in your thinking while you can still change course ([Das](https://medium.com/gt-ups-course/resources-for-academic-writing-in-hci-82a27249cb5f); [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf)).
+- **Outline before you draft.** An outline is cheaper to change than paragraphs and shows you the flow.[^4]<sup>,</sup>[^2]<sup>,</sup>[^3] Plan your figures at the outline stage too.[^2]
+- **Write regularly.** Block a recurring hour each weekday to write, and show up even when you don't feel like it. With no results yet, draft the methods or related work, or write the discussion as if you had your ideal results. Read well-written work too.[^4]<sup>,</sup>[^3]<sup>,</sup>[^7]
+- **Write early in the project.** Early writing exposes flaws in your thinking while you can still change course.[^4]<sup>,</sup>[^2]
 - **Where to start?** There's mixed advice.
   - [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf) starts with the overview.
   - [Das](https://medium.com/gt-ups-course/resources-for-academic-writing-in-hci-82a27249cb5f) outlines the introduction first but writes it last, and starts with the methods when stuck.
-- **Expect to rewrite.** Delete and redo sections, and let drafts sit before rereading ([Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf); [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf)).
-- **Get outside readers.** Ask non-authors to read drafts, and read your work aloud. Early feedback should target scope and approach; later feedback should target exposition ([Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf)).
+- **Expect to rewrite.** Delete and redo sections, and let drafts sit before rereading.[^2]<sup>,</sup>[^3]
+- **Get outside readers.** Ask non-authors to read drafts, and read your work aloud. Early feedback should target scope and approach; later feedback should target exposition.[^2]
 
 ## Sharing your work publicly
 
-- **Blog each paper.** A short post lets you tell your own story and reaches busy colleagues and the communities your work affects ([Fiesler](https://cfiesler.medium.com/why-and-how-academics-should-blog-their-papers-e6869559b8ea)).
-- **Write the post for outsiders.** No jargon or acronyms, skip the methods, link the paper, keep it near 800 words, and add an image. It takes a couple of hours ([Fiesler](https://cfiesler.medium.com/why-and-how-academics-should-blog-their-papers-e6869559b8ea)).
-- **Share code and data** with documentation so others can reproduce your work ([Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf)).
+- **Blog each paper.** A short post lets you tell your own story and reaches busy colleagues and the communities your work affects.[^8]
+- **Write the post for outsiders.** No jargon or acronyms, skip the methods, link the paper, keep it near 800 words, and add an image. It takes a couple of hours.[^8]
+- **Share code and data** with documentation so others can reproduce your work.[^3]
+
+[^1]: [Clemens, LSE Impact Blog](https://blogs.lse.ac.uk/impactofsocialsciences/2018/05/21/writing-a-page-turner-how-to-tell-a-story-in-your-scientific-paper/)
+[^2]: [Durand](http://people.csail.mit.edu/fredo/PUBLI/writing.pdf)
+[^3]: [Vetterli](http://mri.beckman.illinois.edu/resources/good_paper.pdf)
+[^4]: [Das](https://medium.com/gt-ups-course/resources-for-academic-writing-in-hci-82a27249cb5f)
+[^5]: [Das](https://sauvik-das.medium.com/the-day-you-became-an-academic-writer-2706ae01b2d1)
+[^6]: [Bertsekas](http://www.mit.edu/~dimitrib/Ten_Rules.html)
+[^7]: [Das, onboarding](https://spud.gitbook.io/onboarding/week-1/two-daily-habits-to-start-now)
+[^8]: [Fiesler](https://cfiesler.medium.com/why-and-how-academics-should-blog-their-papers-e6869559b8ea)

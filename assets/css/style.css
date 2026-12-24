@@ -219,3 +219,12 @@ select.chip { padding-right: 28px; }
 }
 
 .resources-line { margin: 0; font-size: 18px; }
+
+/* footnotes */
+sup { line-height: 0; }
+a.footnote { font-weight: 700; text-decoration: none; padding: 0 1px; }
+.footnotes { margin-top: 48px; padding-top: 16px; border-top: 1px solid rgba(59,42,36,0.18); font-size: 14.5px; color: var(--muted); }
+.footnotes ol { padding-left: 1.6em; }
+.footnotes li { margin: 0 0 4px; }
+.footnotes li p { margin: 0; }
+.footnotes a.reversefootnote { text-decoration: none; font-weight: 500; }

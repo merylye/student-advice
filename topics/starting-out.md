@@ -15,10 +15,10 @@ topic: starting-out
 
 ## How to get a research position
 
-- **Talk to professors directly.** Ask questions after class or in office hours, go to research talks, and ask to join labs whose work excites you. A few completed classes in the area make you a stronger candidate ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html); [Stanford CS](https://web.archive.org/web/20230328020500/https://cs.stanford.edu/degrees/phd/PhD/GraduateSchoolAdvice.pdf); [Nakai and Guo](https://pg.ucsd.edu/publications/hidden-curriculum-undergrad-mentoring_ICER-2023.pdf); [CRA](https://conquer.cra.org/wp-content/uploads/2021/11/ThePhDinComputing_CRAEWebinar.pdf)).
-- **Use courses as an entry point.** Take project-based and graduate-level courses, and consider turning a course project into research with that professor ([Stanford CS](https://web.archive.org/web/20230328020500/https://cs.stanford.edu/degrees/phd/PhD/GraduateSchoolAdvice.pdf); [CRA](https://conquer.cra.org/wp-content/uploads/2021/11/ThePhDinComputing_CRAEWebinar.pdf)).
+- **Talk to professors directly.** Ask questions after class or in office hours, go to research talks, and ask to join labs whose work excites you. A few completed classes in the area make you a stronger candidate.[^1]<sup>,</sup>[^2]<sup>,</sup>[^3]<sup>,</sup>[^4]
+- **Use courses as an entry point.** Take project-based and graduate-level courses, and consider turning a course project into research with that professor.[^2]<sup>,</sup>[^4]
 - **Apply for funded summer research.** Look into NSF REUs and your university's undergraduate research funding.
-- **Make time during the year.** Aim to work a few hours a week with a professor across a full academic year, and consider a lighter course load if you can still graduate on time ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html)).
+- **Make time during the year.** Aim to work a few hours a week with a professor across a full academic year, and consider a lighter course load if you can still graduate on time.[^1]
 
 ## How to evaluate good research
 
@@ -34,13 +34,20 @@ A quick way to understand any paper, including your own project, is to answer fi
 
 A PhD is a job where you are trained to become an independent researcher.
 
-- **Try research before deciding.** Doing research is the best way to learn whether you like it, ideally alongside an internship or job in your field so you can compare ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html); [CRA](https://conquer.cra.org/wp-content/uploads/2021/11/ThePhDinComputing_CRAEWebinar.pdf)).
-- **Talk to people in industry and research.** Ask professors, PhD students, and friends in industry what they like and dislike about their work ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html)).
-- **Know your reason.** A PhD requires caring about a topic enough to generate your own questions, and a strong reason helps you persist through rejected papers and the mid-PhD slump. If you are unsure, working in industry first is fine ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html); [Krishnamurthi](https://parentheticallyspeaking.org/articles/us-cs-phd-faq/); [Blum](https://www.cs.cmu.edu/~mblum/research/pdf/grad.html)).
-- **Funding exists.** CS PhDs in the US are usually fully funded with tuition and a stipend. Plan for about five to six years ([Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html); [Krishnamurthi](https://parentheticallyspeaking.org/articles/us-cs-phd-faq/); [CRA](https://conquer.cra.org/wp-content/uploads/2021/11/ThePhDinComputing_CRAEWebinar.pdf)).
+- **Try research before deciding.** Doing research is the best way to learn whether you like it, ideally alongside an internship or job in your field so you can compare.[^1]<sup>,</sup>[^4]
+- **Talk to people in industry and research.** Ask professors, PhD students, and friends in industry what they like and dislike about their work.[^1]
+- **Know your reason.** A PhD requires caring about a topic enough to generate your own questions, and a strong reason helps you persist through rejected papers and the mid-PhD slump. If you are unsure, working in industry first is fine.[^1]<sup>,</sup>[^5]<sup>,</sup>[^6]
+- **Funding exists.** CS PhDs in the US are usually fully funded with tuition and a stipend. Plan for about five to six years.[^1]<sup>,</sup>[^5]<sup>,</sup>[^4]
 - **Should you do a master's first?** There's mixed advice.
   - [Stanford CS](https://web.archive.org/web/20230328020500/https://cs.stanford.edu/degrees/phd/PhD/GraduateSchoolAdvice.pdf) says an MS "isn't required!" and recommends applying straight to the PhD if you want research.
   - [Krishnamurthi](https://parentheticallyspeaking.org/articles/us-cs-phd-faq/) suggests a research-track master's if your CS background is weak or you want to test research first.
   - [CRA](https://conquer.cra.org/wp-content/uploads/2021/11/ThePhDinComputing_CRAEWebinar.pdf) notes a master's may shorten the PhD.
 
 If you're applying, see [Choosing a Program and Advisor](../choosing/).
+
+[^1]: [Hewitt](https://www.cs.columbia.edu/~johnhew/undergrad-researchers.html)
+[^2]: [Stanford CS](https://web.archive.org/web/20230328020500/https://cs.stanford.edu/degrees/phd/PhD/GraduateSchoolAdvice.pdf)
+[^3]: [Nakai and Guo](https://pg.ucsd.edu/publications/hidden-curriculum-undergrad-mentoring_ICER-2023.pdf)
+[^4]: [CRA](https://conquer.cra.org/wp-content/uploads/2021/11/ThePhDinComputing_CRAEWebinar.pdf)
+[^5]: [Krishnamurthi](https://parentheticallyspeaking.org/articles/us-cs-phd-faq/)
+[^6]: [Blum](https://www.cs.cmu.edu/~mblum/research/pdf/grad.html)
