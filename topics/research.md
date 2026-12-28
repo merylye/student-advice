@@ -2,15 +2,6 @@
 title: Doing Research
 topic: research
 ---
-
-## Big P and little p
-
-- **Big P** is the large problem in the state of the world. It should be worth caring about for everyone in your audience, and it frames why your work matters.
-- **Little p** is the specific part of the big problem your work addresses. Research questions target a little p, and the gap usually sits at the little p level. Make the little p as specific as possible.
-- A little p chips away at a facet of the big P, and there are little p's all the way down.
-- Some studies, such as ethnographic work, surface new little p's instead of solving one. The results of any study can open new little p's.
-- Keep the big P in view throughout a project; don't dig into little p's while losing sight of it.
-
 ## Finding problems worth working on
 
 - **Work on important problems.** Important results come from important questions,[^1][^2] or as Patterson puts it, solve a problem someone cares about.[^3] Start from a real-world problem or puzzle, then ask whether it also matters to academia.
@@ -22,13 +13,10 @@ topic: research
 - **Use idea-generation patterns.** Tabulate papers by assumptions, methods, and data and look for empty cells; extend your own work along new dimensions; apply tools or data only you have; reproduce prior work; mine "future work" sections; talk to practitioners about their pain points.[^7][^5][^6]
 - **Read and work across fields.** Mastering a neighboring field others ignore gives you an advantage.[^7][^4]
 - **Look where others aren't.** Be wary of crowded, fashionable subfields, and look for confused areas that may hide a simplifying idea.[^4][^2]
-- **Don't clout chase** or pursue projects with a mindset of doing it before someone else does. High quality research takes time. Aim for work that would still be insightful decades from now.
-- **Keep a running list of big problems.** Hold 10 to 20 important problems in mind and set aside regular time to think about them.[^1][^4]
 - **Brainstorm every day.** Set aside 15 to 20 minutes daily. Most of your ideas will be average, so the reliable way to find a good one is to generate many and learn which to throw away. Don't judge ideas too early, and keep a journal of ones you can't pursue yet.[^8][^9]
-- **How ambitious to be early on?** There's mixed advice.
+- **How ambitious to be early on?**
   - [Nielsen](https://web.archive.org/web/20260824165302/https://michaelnielsen.org/blog/principles-of-effective-research/) advises beginners to work mainly on tractable problems.
   - [Kung](https://www.eecs.harvard.edu/htk/phdadvice/) warns against goals too big to finish.
-  - [Hamming](https://www.cs.princeton.edu/~jrex/teaching/spring2005/fft/hamming.html) emphasizes daring to take on important problems.
 - **Talk to experienced people before committing.** Ask senior researchers what remains unresolved, and talk to the audience you hope will care.[^5][^6]
 
 > "People always say to follow your passion and it will lead to the thing you should do. But if you like a lot of different things, it doesn't matter which one you pick, because you'll be happy no matter which you end up with. Do the things you're excited about, and even if you're picking one among many, know that you'll be happy, and you can worry about writing a cohesive narrative onto it later."
@@ -114,18 +102,6 @@ The Heilmeier Catechism asks similar questions: What are you trying to do, with 
 >
 > -[Nicolas Christin](https://www.andrew.cmu.edu/user/nicolasc/)
 
-<div class="exercise" markdown="1">
-### Exercise: 10 research questions in 10 minutes
-
-Set a timer and write ten research questions about your area, one per minute. Don't judge them as you go. Afterward, pick the two most promising and check each against the questions above.
-</div>
-
-<div class="exercise" markdown="1">
-### Exercise: plan backward from the paper
-
-Imagine it's a year from now and you're writing the paper on your first project. What is it about, and what contribution does it make? List the steps that contribution requires, such as a system to build or a study to run. Then list what each of those steps requires, and keep going until you reach steps you can start today.[^14]
-</div>
-
 ## Designing studies
 
 - **Let the question choose the method.** Comparisons call for controlled designs, while questions about barriers call for qualitative work.[^6]
@@ -133,12 +109,6 @@ Imagine it's a year from now and you're writing the paper on your first project.
 - **Pilot everything.** Pilot every element of the study and the analysis before collecting real data.[^6] Build throwaway prototypes and vary one parameter at a time.[^2]
 - **Outline the paper before running the study.** Draft the introduction, claims, related work, method, analysis plan, and limitations, then review it as a peer reviewer would.[^6]
 - **Keep designs simple and reproducible**,[^3] and expect your plan to change during execution.[^2]
-
-<div class="exercise" markdown="1">
-### Exercise: plan a lean test
-
-Write down the core assumption your project depends on. Then design the smallest, cheapest thing you could do to validate or invalidate it: a handful of interviews, a paper prototype, a pilot study, or a quick look at existing data. List three pieces of evidence that this test will teach you what you need to know.
-</div>
 
 ## Kinds of contributions
 
