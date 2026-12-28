@@ -33,7 +33,7 @@ From Jason Eisner's [guide to being a teaching assistant](https://www.cs.jhu.edu
 - **How much to rehearse?** 
   - Rehearse about ten times before the first delivery.[^6]
 - **Treat interviews as two-way.** Research each person in advance, ask about their work, listen more than you talk, take notes each day, and never criticize one place to another.[^9][^7][^3] Do a lower-stakes interview first as practice.[^6][^8]
-- **Negotiate with a plan.** Build a startup budget with justifications, ask for a teaching release, and wait until all offers are in.[^5][^6][^8] On salary, there may be little room to negotiate.[^7] Others say to aim high, because raises build on it.[^9]
+- **Negotiate with a plan.** Build a startup budget with justifications, ask for a teaching release, and wait until all offers are in.[^5][^6][^8]
 - **When to apply to industry?** 
   - Apply once academic interviews are nearly done.[^5]
   - Have an industry or postdoc backup in place.[^6][^7]

@@ -27,7 +27,7 @@ Things people notice when they first watch a recording of themselves:
 
 From the talk guides:
 
-- **Give practice talks to real listeners.** Give about three, to small audiences that mix trusted and skeptical listeners.[^1][^2]
+- **Give practice talks to real listeners.**[^1][^2]
 - **Stay composed.** If you get flustered, take a drink and continue. Don't announce that you're running out of time.[^1][^2]
 - **Repeat each question before answering it**, and say "I don't know" when you don't.[^2]
 
