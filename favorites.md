@@ -36,5 +36,5 @@ permalink: /favorites/
 
 ## Faculty and lab manuals
 
-- [Research with Michael](https://web.archive.org/web/20260906181235/https://hci.stanford.edu/msb/gettingstarted/) (Michael Bernstein)
+- [Research with Michael](https://hci.stanford.edu/msb/gettingstarted/) (Michael Bernstein)
 - [Mor Naaman's lab PhD syllabus](https://s.tech.cornell.edu/phd-syllabus/)
