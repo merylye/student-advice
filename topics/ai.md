@@ -2,7 +2,6 @@
 title: Using Generative AI
 topic: ai
 ---
-
 ## Guidelines for research tasks
 
 - **Don't use LLMs to find references.** They make up literature, favor work that is popular in the press, and misattribute credit.
@@ -34,8 +33,6 @@ Policies change often, so check the current version before you submit.
 ## More reading
 
 - Molly Crockett has a [public resource](https://docs.google.com/document/d/1Fv9TDqghKOQAMUyLNdxUI-eaQIWc2QAuTx0bSJsc-yU/edit?tab=t.0#heading=h.xhqegzmlpvuq) that covers ethical costs and epistemic risks of using proprietary LLMs.
-- **[Expertise before augmentation](https://zenodo.org/records/18452319)** (Krishnan, 2026) is a practical guide for research trainees. It argues for building core skills before handing tasks to AI, and gives task-specific guidance for data analysis, literature review, writing manuscripts and proposals, figures, and communication.
-- **Understanding as evidence of authorship.** Payan, Gyevnár, Kasirzadeh, and Shah propose a proctored test of whether authors understand their own papers, and found its scores predicted which papers participants had written.[^5] The study is preliminary.
 
 [^1]: [ACM Policy on Authorship](https://www.acm.org/publications/policies/new-acm-policy-on-authorship)
 [^2]: [SIGCHI](https://sigchi.org/news/blog/acm-publications-policy-guidance-for-sigchi-venues/)
