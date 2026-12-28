@@ -52,11 +52,11 @@ topic: funding
 
 ### Conference travel
 
-- **Volunteer.** CHI's student volunteers get conference registration waived plus breakfast and lunch on site, in exchange for about 20 hours of work. Undergraduate, master's, and PhD students are eligible. Most spots are filled by lottery through the [CHISV system](https://new.chisv.org), which opens months before the conference. Housing and travel are not covered.[^7] Many other ACM conferences run similar programs.
-- **Apply for SIGCHI's Gary Marsden Travel Awards.** Students, early-career researchers, and people facing financial hardship or lacking institutional support can apply. The award covers registration and reimburses travel costs after the conference, and applications are judged on financial need and benefit to you. There are seven deadlines a year (the 9th of January, February, March, May, July, September, and November), and you must apply more than a month before the conference.[^8]
+- **Volunteer.** CHI's student volunteers get conference registration waived plus breakfast and lunch on site, in exchange for about 20 hours of work. Undergraduate, master's, and PhD students are eligible. Most spots are filled by lottery through the [CHISV system](https://new.chisv.org), which opens months before the conference. Housing and travel are not covered.[^6] Many other ACM conferences run similar programs.
+- **Apply for SIGCHI's Gary Marsden Travel Awards.** Students, early-career researchers, and people facing financial hardship or lacking institutional support can apply. The award covers registration and reimburses travel costs after the conference, and applications are judged on financial need and benefit to you. There are seven deadlines a year (the 9th of January, February, March, May, July, September, and November), and you must apply more than a month before the conference.[^7]
 - **Look for conference-specific student travel grants.** Many conferences, such as ICWSM and CSCW, announce their own student travel grants on their websites, often with deadlines well before the event.
-- **Attend funded workshops.** The CRA-WP Grad Cohort Workshop is free for master's and PhD students in computing at North American institutions, and reimburses airfare, ground transport, meals, and a shared hotel room. Priority goes to first-time attendees. It covers finding a research topic, publishing, working with your advisor, and careers. Applications open in the fall.[^9]
-- **Check your university and department.** Many schools fund student conference travel separately from research grants. At CMU, for example, the Graduate Student Assembly runs conference funding, and Scholarly Project Funding gives $750 for research costs such as datasets, software, participant fees, and research travel, excluding conference travel.[^10]
+- **Attend funded workshops.** The CRA-WP Grad Cohort Workshop is free for master's and PhD students in computing at North American institutions, and reimburses airfare, ground transport, meals, and a shared hotel room. Priority goes to first-time attendees. It covers finding a research topic, publishing, working with your advisor, and careers. Applications open in the fall.[^8]
+- **Check your university and department.** Many schools fund student conference travel separately from research grants. At CMU, for example, the Graduate Student Assembly runs conference funding, and Scholarly Project Funding gives $750 for research costs such as datasets, software, participant fees, and research travel, excluding conference travel.[^9]
 - **Plan for reimbursement delays.** Most travel funding pays you back weeks after the trip, so you may need to cover airfare and hotels upfront. Some programs, including SIGCHI's awards and CRA-WP, can pay costs in advance if you ask.
 
 [^1]: [Strouse](https://djstrouse.com/guide-to-applying-to-us-science-phd-programs-and-fellowships)
@@ -64,8 +64,7 @@ topic: funding
 [^3]: [Safavi](https://tsafavi.github.io/nsf-grfp.html)
 [^4]: [Lang](https://www.alexhunterlang.com/nsf-fellowship)
 [^5]: [URI Graduate Writing Center](https://web.uri.edu/graduate-writing-center/tips-for-the-nsf-grfp-application/)
-[^6]: [Stipends analysis](https://web.mit.edu/julianst/www/phdstipends/stipends.html)
-[^7]: [CHI 2026 call for SVs](https://chi2026.acm.org/2025/10/16/call-for-svs/)
-[^8]: [SIGCHI](https://sigchi.org/resources/gary-marsden-travel-awards)
-[^9]: [CRA-WP](https://cra.org/cra-wp/grad-cohort-workshops/)
-[^10]: [CMU](https://www.cmu.edu/graduate/funding/research-grants.html)
+[^6]: [CHI 2026 call for SVs](https://chi2026.acm.org/2025/10/16/call-for-svs/)
+[^7]: [SIGCHI](https://sigchi.org/resources/gary-marsden-travel-awards)
+[^8]: [CRA-WP](https://cra.org/cra-wp/grad-cohort-workshops/)
+[^9]: [CMU](https://www.cmu.edu/graduate/funding/research-grants.html)

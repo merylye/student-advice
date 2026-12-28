@@ -26,17 +26,17 @@ More on expectations:
 
 - **Treat meetings as help-seeking, not tests.** Presenting your week as positively as possible and hiding what you couldn't do leaves you struggling silently with the same problems. Bring the problems and questions you need help with, including soft skills like time management, losing motivation, or managing undergraduate RAs.
 - **Your advisor wants you to succeed.** They plan to work with you for years. You are not being assessed for selection, as you were in undergrad; the goal is the shortest path to building you up as a researcher.
-- **Bring decisions, not a status list.** Before the meeting, write down the decisions that need to be made to reach your next goal. Sort out which questions need your advisor, which a labmate could answer, and what specific actions you need from your advisor, such as a recommendation letter by a certain date. For each decision, bring a few concrete options for your advisor to choose among.[^2] Send the agenda ahead of time, and save part of the meeting for questions about the program or your career.[^5]
+- **Bring decisions, not a status list.** Before the meeting, write down the decisions that need to be made to reach your next goal. Sort out which questions need your advisor, which a labmate could answer, and what specific actions you need from your advisor, such as a recommendation letter by a certain date. For each decision, bring a few concrete options for your advisor to choose among.[^2] Send the agenda ahead of time, and save part of the meeting for questions about the program or your career.[^4]
 - **Start with a recap.** Advisors are busy and often don't remember last week's meeting. Open by recapping what you decided last time, and keep running meeting notes for each project in a shared doc.
-- **Keep in regular contact.** Advisors like students who stop by outside scheduled meetings,[^6] and feedback every week or two reduces uncertainty and isolation.[^2] Send regular status reports to your advisor and committee.[^7]
-- **Try first, then ask.** Solve what you can before bringing a problem to your advisor.[^6][^7]
+- **Keep in regular contact.** Advisors like students who stop by outside scheduled meetings,[^5] and feedback every week or two reduces uncertainty and isolation.[^2] Send regular status reports to your advisor and committee.[^6]
+- **Try first, then ask.** Solve what you can before bringing a problem to your advisor.[^5][^6]
 - **Follow up.** Busy faculty need reminders and aren't offended by them.[^2]
-- **Ask for the feedback you need**, on theory and methods as well as writing.[^8]
+- **Ask for the feedback you need**, on theory and methods as well as writing.[^7]
 
 ## Taking ownership
 
 - **Drive your own projects.** Your advisor isn't a day-to-day boss, so create your own deadlines and accountability, such as lab talks and scheduled one-on-ones.[^2]
-- **Contribute your own ideas.** Students want room to propose ideas beyond grunt work.[^8] Chris Martens found that moving to a problem she devised herself was a turning point.[^9]
+- **Contribute your own ideas.** Students want room to propose ideas beyond grunt work.[^7] Chris Martens found that moving to a problem she devised herself was a turning point.[^8]
 - **Make up for gaps.** No advisor is perfect, so take initiative where yours falls short.[^2]
 
 ## Methods and feedback
@@ -47,20 +47,19 @@ More on expectations:
 
 ## The professional side
 
-- **Keep it professional.** Leave personal matters mostly out of the relationship,[^6] and as a funded RA, expect to deliver results.[^7]
-- **Choose your committee carefully and listen to it.** Avoid members who are in conflict with your advisor,[^6] and keep them informed, since they remember the advice they gave.[^10]
-- **Be good to staff and peers.** Department staff can help with pay, equipment, and paperwork.[^6] Peers can give feedback on papers and tips on working with particular faculty.[^11]
-- **When you supervise students, meet regularly and step back.** Regular meetings with the undergrads and master's students you supervise shape a week of their work and train them to work independently. Hovering over their work leaves them needing your constant attention.[^12]
+- **Keep it professional.** Leave personal matters mostly out of the relationship,[^5] and as a funded RA, expect to deliver results.[^6]
+- **Choose your committee carefully and listen to it.** Avoid members who are in conflict with your advisor,[^5] and keep them informed, since they remember the advice they gave.[^9]
+- **Be good to staff and peers.** Department staff can help with pay, equipment, and paperwork.[^5] Peers can give feedback on papers and tips on working with particular faculty.[^10]
+- **When you supervise students, meet regularly and step back.** Regular meetings with the undergrads and master's students you supervise shape a week of their work and train them to work independently. Hovering over their work leaves them needing your constant attention.[^11]
 
 [^1]: [Vinitsky](https://web.archive.org/web/20230606000504/http://eugenevinitsky.github.io/posts/expectation_setting.html)
 [^2]: [Guo](https://pg.ucsd.edu/)
 [^3]: [Marcus](https://marcua.net/writing/gradschool-guide/)
-[^4]: [Das](https://spud.gitbook.io/onboarding/week-1/two-daily-habits-to-start-now)
-[^5]: [Das](https://spud.gitbook.io/onboarding/week-2/meeting-with-me)
-[^6]: [APA, Dear Advisee](https://www.apa.org/monitor/2012/07-08/advisee)
-[^7]: [Azuma](https://www.cs.unc.edu/~azuma/hitch4.html)
-[^8]: [APA, Dear Advisor](https://www.apa.org/monitor/2012/07-08/advisor)
-[^9]: [Martens](https://lambdamaphone.blogspot.com/2015/11/how-to-get-phd-in-computer-science-if.html)
-[^10]: [Might](https://matt.might.net/articles/ways-to-fail-a-phd/)
-[^11]: [Rexford](https://blog.citp.princeton.edu/2010/09/27/advice-new-graduate-students/)
-[^12]: [Das](https://spud.gitbook.io/onboarding/week-4/managing-undergraduates-and-masters-students)
+[^4]: [Das](https://spud.gitbook.io/onboarding/week-2/meeting-with-me)
+[^5]: [APA, Dear Advisee](https://www.apa.org/monitor/2012/07-08/advisee)
+[^6]: [Azuma](https://www.cs.unc.edu/~azuma/hitch4.html)
+[^7]: [APA, Dear Advisor](https://www.apa.org/monitor/2012/07-08/advisor)
+[^8]: [Martens](https://lambdamaphone.blogspot.com/2015/11/how-to-get-phd-in-computer-science-if.html)
+[^9]: [Might](https://matt.might.net/articles/ways-to-fail-a-phd/)
+[^10]: [Rexford](https://blog.citp.princeton.edu/2010/09/27/advice-new-graduate-students/)
+[^11]: [Das](https://spud.gitbook.io/onboarding/week-4/managing-undergraduates-and-masters-students)

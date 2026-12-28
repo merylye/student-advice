@@ -13,27 +13,27 @@ Processes change from year to year and venue to venue, so check the current call
 
 ## Reading a paper as a reviewer
 
-- **Start with the abstract and introduction.** They should tell you what was done, why, and how. Compare those claims against what the paper delivers.[^2][^1]
-- **Read with questions.** List the questions you need answered to accept the paper, using criteria such as generalizability, replicability, validity, novelty, ethics, and impact.[^2] Chan's core questions: Is the problem real? Are the contributions real? Does the theory hold? Are the experiments sufficient?[^1]
+- **Start with the abstract and introduction.** They should tell you what was done, why, and how. Compare those claims against what the paper delivers.[^1][^2]
+- **Read with questions.** List the questions you need answered to accept the paper, using criteria such as generalizability, replicability, validity, novelty, ethics, and impact.[^1] Chan's core questions: Is the problem real? Are the contributions real? Does the theory hold? Are the experiments sufficient?[^2]
 - **Judge the advance in knowledge**, and whether it is well grounded.[^3]
-- **Stay within your expertise.** Skip criteria you can't judge, and tell the chair if you can't assess validity.[^2][^3] You can decline a review when you lack the expertise or are overloaded.[^4]
+- **Stay within your expertise.** Skip criteria you can't judge, and tell the chair if you can't assess validity.[^1][^3] You can decline a review when you lack the expertise or are overloaded.[^4]
 
 ## What a good review contains
 
-- **Focus on the big picture.** Long typo lists and scattered nitpicks dilute your main message.[^2][^1]
-- **Give a reason for every judgment.** If you say the work isn't novel, cite the prior work.[^3][^1]
-- **List strengths, weaknesses, and fixes.** Say whether the evidence supports the claims, check for fundamental flaws, and name what most needs improvement. Your unanswered questions can become revision requests.[^3][^2]
+- **Focus on the big picture.** Long typo lists and scattered nitpicks dilute your main message.[^1][^2]
+- **Give a reason for every judgment.** If you say the work isn't novel, cite the prior work.[^3][^2]
+- **List strengths, weaknesses, and fixes.** Say whether the evidence supports the claims, check for fundamental flaws, and name what most needs improvement. Your unanswered questions can become revision requests.[^3][^1]
 - **Summary: long or short?** There's mixed advice.
   - [CVPR](https://cvpr2022.thecvf.com/sites/default/files/2021-11/How%20to%20be%20a%20good%20reviewer-tutorials%20for%20cvpr2022%20reviewers.pptx.pdf) asks for a concise summary of the problem, solution, and contribution.
   - [Chan](https://engineering.purdue.edu/ChanGroup/write_review.html) says to skip a long summary, since editors are experts.
   - [Das](https://sauvik-das.medium.com/a-quick-guide-to-reviewing-papers-quick-fe9a493ed228) writes his summary as he reads to sharpen his questions.
-- **Make a clear recommendation** and a strong case for it.[^1]
+- **Make a clear recommendation** and a strong case for it.[^2]
 
 ## Fair standards and tone
 
 - **Don't invent requirements.** Don't reject a paper for failing to beat the state of the art, for lacking a theorem, or on novelty alone. "No paper is perfect".[^3]
 - **Don't penalize papers for discussing their limitations**.[^3]
-- **Be compassionate and constructive.** Comment on the work, never the authors, and suggest how to improve the paper.[^2][^3]
+- **Be compassionate and constructive.** Comment on the work, never the authors, and suggest how to improve the paper.[^1][^3]
 - **Be reliable.** Submit on time, read the rebuttal and say whether it changed your view, and send ethics concerns to the chairs.[^3]
 
 ## Writing rebuttals
@@ -48,8 +48,8 @@ Processes change from year to year and venue to venue, so check the current call
 - **Focus on undecided reviewers**, and expect scores to move only a little.[^6]
 - **Fix the paper too.** If a reviewer misunderstood, fix the writing that caused it, and make every promised change if accepted.[^5]
 
-[^1]: [Chan](https://engineering.purdue.edu/ChanGroup/write_review.html)
-[^2]: [Das](https://sauvik-das.medium.com/a-quick-guide-to-reviewing-papers-quick-fe9a493ed228)
+[^1]: [Das](https://sauvik-das.medium.com/a-quick-guide-to-reviewing-papers-quick-fe9a493ed228)
+[^2]: [Chan](https://engineering.purdue.edu/ChanGroup/write_review.html)
 [^3]: [CVPR 2022 reviewer tutorial](https://cvpr2022.thecvf.com/sites/default/files/2021-11/How%20to%20be%20a%20good%20reviewer-tutorials%20for%20cvpr2022%20reviewers.pptx.pdf)
 [^4]: [Ko](https://faculty.washington.edu/ajko/faq)
 [^5]: [Elmqvist](https://sites.umiacs.umd.edu/elm/2016/11/19/writing-rebuttals/)

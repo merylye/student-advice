@@ -131,7 +131,7 @@ A paper can make more than one contribution, but name the primary one. Artifact 
 - **Surround yourself with stimulating people.** Talk regularly with labmates, attend reading groups, and start one if none exists.[^1][^4]
 - **Write down a vision.** Decide what kind of researcher you want to become, and aim for a combination of abilities few others have.[^4]
 - **Keep practicing new skills.** Pick courses and internships that stretch you, and watch for complacency, such as when your new ideas don't excite you but look like a safe paper.[^8]
-- **Write to think.** Writing extends your reasoning.[^15]
+- **Write to think.** Writing extends your reasoning.[^14]
 - **Develop your own research taste.** Early on, it's natural to judge your work by other people's opinions: your advisor, reviewers, the audience at a talk. Over time, develop your own sense of what good research is. Different communities value different kinds of work, so one community's judgment doesn't define the value of yours.
 - **Handling conflict.** Hamming advises picking your battles and presenting accomplished facts instead of asking permission. Nielsen advises addressing conflicts directly and early, after preparing for the conversation.
 
@@ -148,5 +148,4 @@ A paper can make more than one contribution, but name the primary one. Artifact 
 [^11]: [Das](https://spud.gitbook.io/onboarding/resources/starter-reading-list)
 [^12]: [Keshav](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)
 [^13]: [A Lawn Unto Herself](https://alawuntoherself.com/2016/05/20/how-i-use-excel-to-manage-my-literature-review/)
-[^14]: [Das](https://spud.gitbook.io/onboarding/week-4/backprop)
-[^15]: [Blum](https://www.cs.cmu.edu/~mblum/research/pdf/grad.html)
+[^14]: [Blum](https://www.cs.cmu.edu/~mblum/research/pdf/grad.html)

@@ -38,4 +38,3 @@ Policies change often, so check the current version before you submit.
 [^2]: [SIGCHI](https://sigchi.org/news/blog/acm-publications-policy-guidance-for-sigchi-venues/)
 [^3]: [NSF](https://www.nsf.gov/policies/ai/merit-review)
 [^4]: [Monperrus](https://www.monperrus.net/martin/generative-ai-scientific-writing)
-[^5]: [greCAPTCHA, 2026](https://arxiv.org/abs/2609.20481)

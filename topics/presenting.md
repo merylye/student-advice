@@ -50,4 +50,3 @@ From the talk guides:
 [^4]: [Vaughan](https://medium.com/@jennwv/nine-things-i-wish-i-had-known-the-first-time-i-came-to-nips-b939330661ed)
 [^5]: [Cai](https://medium.com/syncedreview/neurips-2018-through-the-eyes-of-first-timers-5156384900bd)
 [^6]: [International Conference Alerts](https://internationalconferencealerts.com/blog/how-to-make-a-plan-to-attend-international-academic-conferences/)
-[^7]: [Eysenbach and Bhupatiraju](https://medium.com/@erl.leads/hitchhikers-guide-to-organizing-an-academic-workshop-cc9a5b1c32c9)
