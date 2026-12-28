@@ -2,7 +2,6 @@
 title: Time Management and Work-Life Balance
 topic: time-wellbeing
 ---
-
 ## The three burners heuristic
 
 - At any given time, keep a "front burner," a "middle burner," and a "back burner."
@@ -49,7 +48,7 @@ topic: time-wellbeing
 - **Set your own deadline before the real one.** Finish a week early,[^2] or set an internal deadline two weeks early and have a full draft reviewed with the real review form.[^8] Track deadlines yourself instead of relying on your advisor.
 - **Practice finishing.** Jean Yang counts finishing as a core research skill.[^9]
 - **It's your paper.** You are the one who is excited about finishing it. No one cares more about *your* research than *you*.
-- **Submit to make the deadline?** There's mixed advice.
+- **Submit to make the deadline?** 
   - [Matt Might](https://matt.might.net/articles/productivity-tips-hints-hacks-tricks-for-grad-students-academics/) favors submitting good-enough work and publishing in stages.
   - [Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf) warn against submitting weak work, since "there is always another deadline around the corner," and favor a few strong papers over many weak ones.
   - [Karpathy](https://karpathy.github.io/2016/09/07/phd/) also warns against slicing one project into many small papers.
