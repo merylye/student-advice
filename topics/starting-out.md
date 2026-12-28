@@ -38,10 +38,8 @@ A PhD is a job where you are trained to become an independent researcher.
 - **Talk to people in industry and research.** Ask professors, PhD students, and friends in industry what they like and dislike about their work.[^1]
 - **Know your reason.** A PhD requires caring about a topic enough to generate your own questions, and a strong reason helps you persist through rejected papers and the mid-PhD slump. If you are unsure, working in industry first is fine.[^1][^5][^6]
 - **Funding exists.** CS PhDs in the US are usually fully funded with tuition and a stipend. Plan for about five to six years.[^1][^5][^4]
-- **Should you do a master's first?** There's mixed advice.
+- **Should you do a master's first?** 
   - [Stanford CS](https://web.archive.org/web/20230328020500/https://cs.stanford.edu/degrees/phd/PhD/GraduateSchoolAdvice.pdf) says an MS "isn't required!" and recommends applying straight to the PhD if you want research.
-  - [Krishnamurthi](https://parentheticallyspeaking.org/articles/us-cs-phd-faq/) suggests a research-track master's if your CS background is weak or you want to test research first.
-  - [CRA](https://conquer.cra.org/wp-content/uploads/2021/11/ThePhDinComputing_CRAEWebinar.pdf) notes a master's may shorten the PhD.
 
 If you're applying, see [Choosing a Program and Advisor](../choosing/).
 
