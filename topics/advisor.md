@@ -2,7 +2,6 @@
 title: Working with Your Advisor/Mentor
 topic: advisor
 ---
-
 ## Boss and mentor
 
 Your advisor is your ***boss*** as well as your ***mentor***. As your boss, they pay for your tuition and stipend, so preferably, you do work that can be funded by a particular grant, in which you probably had little to no input. But hopefully, if you found the right advisor (which means aligning in terms of research interest AND personality), it shouldn't be too hard for you to figure out a project that fits both of your interests.
@@ -22,18 +21,6 @@ More on expectations:
 - **Ask what is expected of you each year.** Written expectations keep you from overworking toward impossible goals or underestimating the effort needed.[^1]
 - **Raise trouble early.** If you're falling behind, talk with your advisor so you can find the cause together.[^1] If you're stuck for about a week, ask your advisor, a senior student, or a postdoc,[^2] and say "I'm overwhelmed" before a deadline turns into a crisis.[^3]
 - **Ask how much of each paper you should draft yourself**.[^2]
-
-<div class="exercise" markdown="1">
-### Exercise: make a PhD curriculum
-
-List the experiences you want during your PhD: a project sequence, technical and research skills, reviewing papers, mentoring junior researchers, teaching, a doctoral consortium, a systematic literature review, giving talks, meeting faculty, and an outside hobby. Revisit it each year with your advisor. Start from this [PhD Curriculum (aka Bucket List) template](https://docs.google.com/document/d/1odv3E1QuMM6AUL3TuRaWxvKsZq8V90v27hpsOji1C6o/edit).
-</div>
-
-<div class="exercise" markdown="1">
-### Exercise: set your first-semester goals
-
-Write a short note on your goals for your first semester, and make each one checkable. For example, write "have the methodology of my first study outlined" instead of "get research done".[^4]
-</div>
 
 ## Meetings and staying in touch
 
