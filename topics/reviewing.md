@@ -2,9 +2,6 @@
 title: Reviewing and Publishing
 topic: reviewing
 ---
-
-**Reviewing pays off.** It teaches you to write, builds relationships with editors, and gives you early access to new work.[^1]
-
 ## How peer review works (CHI as an example)
 
 - Papers chairs oversee subcommittee chairs, who each manage a group of associate chairs (ACs).
