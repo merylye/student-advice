@@ -2,36 +2,17 @@
 title: Presenting and Networking
 topic: presenting
 ---
-
 ## Structuring a talk
 
 - **Use a short talk to make people want to read the paper.** Give context, motivation, and intuition instead of full detail.[^1][^2]
 - **Fit the talk to the audience.** A research-group talk, a conference talk, and an invited talk have different goals.[^2]
-- **Motivate the question for a diverse audience.** Start with the big P to place the topic in a relatable context, then zoom in to the little p.
 - **Set up your central message early.** When it arrives late, it seems disconnected from everything before it.
 - **Be explicit about your novelty** and what past work misses.
 - **In a short talk, less is more.** Focus on the key takeaway and one research question, and cut what you don't have time to explain instead of using shorthand. Covering everything makes the audience miss what matters.
 - **Points connected in your head may not be connected for the audience.** Make links between examples, prior work, and your main point explicit, and bridge transitions between parts of the talk.
 - **One case study can beat several examples** whose comparison the audience never sees.
 - **Define jargon** and use concrete examples for abstract ideas.
-- **End with the new little p's your work creates** and why they matter.
 - **Anticipate questions** from people you haven't met, and build a model of how others think.
-
-## Designing slides
-
-- **Make each slide title state the slide's point.** Informative titles help listeners who drift off, and test whether you understand each slide.[^1][^2]
-- **Use large type and real figures.** Use large sans-serif fonts, and prefer real figures over text and clip art.[^1][^2]
-- **Remove clutter:** logos, repeated conference names, decorations, and transitions.[^1][^2]
-- **Keep text light.** Use highlighting and opacity to direct attention.
-- **Check your colors on the projector.** They can look very different from your laptop.
-- **Don't read your slides.** Explain what matters and how the parts connect.[^1][^2]
-- **Outline slides?** There's mixed advice.
-  - [Ernst](https://homes.cs.washington.edu/~mernst/advice/giving-talk.html) says never open with one and use one only at major section breaks.
-  - [Shewchuk](https://people.eecs.berkeley.edu/~jrs/speaking.html) recommends brief section slides for talks of 30 minutes or more.
-- **How to end?** There's mixed advice.
-  - [Shewchuk](https://people.eecs.berkeley.edu/~jrs/speaking.html) ends by saying "Thank you" to cue applause.
-  - [Ernst](https://homes.cs.washington.edu/~mernst/advice/giving-talk.html) advises against a "Thank you" or "Questions" slide and leaves a contributions slide on screen during Q&A.
-  - You can do both: say thank you while showing your conclusions.
 
 ## Delivery
 
@@ -50,12 +31,6 @@ From the talk guides:
 - **Stay composed.** If you get flustered, take a drink and continue. Don't announce that you're running out of time.[^1][^2]
 - **Repeat each question before answering it**, and say "I don't know" when you don't.[^2]
 
-<div class="exercise" markdown="1">
-### Exercise: record a two-minute talk
-
-Prepare a two-minute talk on your research, record it, and watch it. Write down at least three things you notice about yourself and your slides.
-</div>
-
 ## Elevator pitches
 
 - **Prepare a 30- to 60-second version of your research.** Focus on your goals and why the work excites you, and leave out technical details.[^3][^4] Try different hooks and frames, and aim to create a knowledge gap that makes the listener ask a question.
@@ -65,13 +40,9 @@ Prepare a two-minute talk on your research, record it, and watch it. Write down 
 ## Conferences and networking
 
 - **Talk to people.** While search engines and AI are useful for brainstorming and querying knowledge, field experts offer independent, nuanced perspectives you won't find elsewhere. Research involves much more socializing than most of us anticipated, and meeting new people may turn out to be the most enjoyable part.
-- **Skip some talks to make room for conversations.** Much of a conference's value is in hallway conversations, meals, and dinners, and overscheduling leads to burnout.[^4][^5]
 - **Use questions as openers.** Ask speakers questions after their talks, ask basic questions at posters, and talk to strangers at lunch.[^4][^5]
 - **Prioritize peers.** Your most lasting connections are often with people at your own career stage, and accepting their invitations introduces you to others.[^4]
 - **Prepare and follow up.** Before the event, pick people to meet and read their work. Within a few days afterward, email new contacts and mention specific ideas you discussed.[^6][^5]
-- **Take breaks**, especially if you're an introvert.[^4]
-- **Explore outside your area.** Attend a tutorial (a crash course for non-experts) or a workshop on an unfamiliar topic.[^4][^5]
-- **Organizing a workshop takes months and a team.** Start about seven months ahead with at least two co-organizers, recruit speakers before the proposal deadline, keep backup reviewers and speakers, and start fundraising as soon as you're accepted.[^7]
 
 [^1]: [Shewchuk](https://people.eecs.berkeley.edu/~jrs/speaking.html)
 [^2]: [Ernst](https://homes.cs.washington.edu/~mernst/advice/giving-talk.html)
