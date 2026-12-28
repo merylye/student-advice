@@ -2,7 +2,6 @@
 title: Writing
 topic: writing
 ---
-
 ## The parts of an HCI paper
 
 Jacob Wobbrock's [annotated CHI paper template](https://faculty.washington.edu/wobbrock/pubs/Wobbrock-2015.pdf) explains what each section should do:
@@ -37,12 +36,6 @@ Jacob Wobbrock's [annotated CHI paper template](https://faculty.washington.edu/w
 - **Motivate each component.** Introduce each piece through the challenge it solves, and explain why you made each choice.[^2] Results should "make a point".[^3]
 - **Report results plainly.** A p = 0.43 is not "trending towards significance".[^4]
 - **Write a full discussion.** Discussions are often too short.[^1]
-
-<div class="exercise" markdown="1">
-### Exercise: Before → Then
-
-Summarize a piece of work in two sentences: the state of the world *before* it, and the state of the world *then*, after it. If you can't, the speaker or author didn't make the contribution clear, or you missed it. Try it on your own project too.
-</div>
 
 ## Clarity for the reader
 
