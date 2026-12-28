@@ -15,8 +15,8 @@ topic: research
 - **Look where others aren't.** Be wary of crowded, fashionable subfields, and look for confused areas that may hide a simplifying idea.[^4][^2]
 - **Brainstorm every day.** Set aside 15 to 20 minutes daily. Most of your ideas will be average, so the reliable way to find a good one is to generate many and learn which to throw away. Don't judge ideas too early, and keep a journal of ones you can't pursue yet.[^8][^9]
 - **How ambitious to be early on?**
-  - [Nielsen](https://web.archive.org/web/20260824165302/https://michaelnielsen.org/blog/principles-of-effective-research/) advises beginners to work mainly on tractable problems.
-  - [Kung](https://www.eecs.harvard.edu/htk/phdadvice/) warns against goals too big to finish.
+  - As a beginner, work mainly on tractable problems.[^4]
+  - Avoid goals too big to finish.[^2]
 - **Talk to experienced people before committing.** Ask senior researchers what remains unresolved, and talk to the audience you hope will care.[^5][^6]
 
 > "People always say to follow your passion and it will lead to the thing you should do. But if you like a lot of different things, it doesn't matter which one you pick, because you'll be happy no matter which you end up with. Do the things you're excited about, and even if you're picking one among many, know that you'll be happy, and you can worry about writing a cohesive narrative onto it later."

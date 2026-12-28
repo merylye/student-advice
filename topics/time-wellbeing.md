@@ -49,9 +49,9 @@ topic: time-wellbeing
 - **Practice finishing.** Jean Yang counts finishing as a core research skill.[^9]
 - **It's your paper.** You are the one who is excited about finishing it. No one cares more about *your* research than *you*.
 - **Submit to make the deadline?** 
-  - [Matt Might](https://matt.might.net/articles/productivity-tips-hints-hacks-tricks-for-grad-students-academics/) favors submitting good-enough work and publishing in stages.
-  - [Dredze and Wallach](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf) warn against submitting weak work, since "there is always another deadline around the corner," and favor a few strong papers over many weak ones.
-  - [Karpathy](https://karpathy.github.io/2016/09/07/phd/) also warns against slicing one project into many small papers.
+  - Submit good-enough work and publish in stages.[^4]
+  - Don't submit weak work, since "there is always another deadline around the corner," and aim for a few strong papers over many weak ones.[^2]
+  - Don't slice one project into many small papers.[^8]
 - **Pace yourself.** A paper a year earlier or later matters little over a career, CS PhDs often take five to six years, and there's no pressure for a first-year paper.[^10][^2] Das judges progress by submissions rather than acceptances; one new submission a year is on track, and two is very good.[^11]
 
 ## Saying no

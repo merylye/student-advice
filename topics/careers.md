@@ -31,12 +31,12 @@ From Jason Eisner's [guide to being a teaching assistant](https://www.cs.jhu.edu
 - **Prepare strong materials.** Keep the cover letter short, write the research statement for a broad CS audience, take the teaching statement seriously, and keep your website current, since interviewers check it.[^7][^5][^3][^6] Track every school's deadlines in a spreadsheet.
 - **Prepare the job talk carefully.** Keep it to about 50 minutes, make it accessible to people outside your area, show what you personally did, and spend time on future work.[^7][^9][^3] Practice with varied audiences and record yourself.
 - **How much to rehearse?** 
-  - [Matt Might](http://matt.might.net/articles/advice-for-academic-job-hunt/) suggests about ten rehearsals before the first delivery.
+  - Rehearse about ten times before the first delivery.[^6]
 - **Treat interviews as two-way.** Research each person in advance, ask about their work, listen more than you talk, take notes each day, and never criticize one place to another.[^9][^7][^3] Do a lower-stakes interview first as practice.[^6][^8]
-- **Negotiate with a plan.** Build a startup budget with justifications, ask for a teaching release, and wait until all offers are in.[^5][^6][^8] On salary, Ernst says there's little room to negotiate, while Wing says to aim high because raises build on it.
+- **Negotiate with a plan.** Build a startup budget with justifications, ask for a teaching release, and wait until all offers are in.[^5][^6][^8] On salary, there may be little room to negotiate.[^7] Others say to aim high, because raises build on it.[^9]
 - **When to apply to industry?** 
-  - [Papernot and Redmiles](https://docs.google.com/document/u/1/d/e/2PACX-1vSeOnC_QdaJVc3OuuMfDHVlk3QotUxvghytRFaDsrdA0uovD5axQjp8kJCM4Evu1cCf9Hg_u_Stabu1/pub) say apply once academic interviews are nearly done.
-  - [Might](http://matt.might.net/articles/advice-for-academic-job-hunt/) and [Ernst](https://homes.cs.washington.edu/~mernst/advice/academic-job.html) recommend having an industry or postdoc backup in place.
+  - Apply once academic interviews are nearly done.[^5]
+  - Have an industry or postdoc backup in place.[^6][^7]
 - **Rejection often reflects the department's needs.** Hiring depends on constraints you can't see.[^10][^3] Decline graciously and keep contacts, since the people you meet may become colleagues.[^7]
 
 [^1]: [APA, Dear Advisor](https://www.apa.org/monitor/2012/07-08/advisor)

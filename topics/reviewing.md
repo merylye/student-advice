@@ -24,9 +24,9 @@ Processes change from year to year and venue to venue, so check the current call
 - **Give a reason for every judgment.** If you say the work isn't novel, cite the prior work.[^3][^2]
 - **List strengths, weaknesses, and fixes.** Say whether the evidence supports the claims, check for fundamental flaws, and name what most needs improvement. Your unanswered questions can become revision requests.[^3][^1]
 - **Summary: long or short?** There's mixed advice.
-  - [CVPR](https://cvpr2022.thecvf.com/sites/default/files/2021-11/How%20to%20be%20a%20good%20reviewer-tutorials%20for%20cvpr2022%20reviewers.pptx.pdf) asks for a concise summary of the problem, solution, and contribution.
-  - [Chan](https://engineering.purdue.edu/ChanGroup/write_review.html) says to skip a long summary, since editors are experts.
-  - [Das](https://sauvik-das.medium.com/a-quick-guide-to-reviewing-papers-quick-fe9a493ed228) writes his summary as he reads to sharpen his questions.
+  - Write a concise summary of the problem, solution, and contribution.[^3]
+  - Skip a long summary, since editors are experts.[^2]
+  - Write the summary as you read, to sharpen your questions.[^1]
 - **Make a clear recommendation** and a strong case for it.[^2]
 
 ## Fair standards and tone
@@ -43,8 +43,8 @@ Processes change from year to year and venue to venue, so check the current call
 - **Promise small, specific changes.** Give exact details, say where each change goes, and explain what you'll cut to make room.[^5][^6]
 - **Be polite, firm, and factual.** Never blame or insult reviewers, and avoid sarcasm.[^5][^6]
 - **Admit weaknesses?** There's mixed advice.
-  - [Elmqvist](https://sites.umiacs.umd.edu/elm/2016/11/19/writing-rebuttals/) advises never admitting a major flaw and presenting concerns as needing minor clarification.
-  - [Bigham](http://jeffreybigham.com/blog/2019/jeffs-rebuttal-guide.html) advises accepting some limitations to build credibility.
+  - Never admit a major flaw, and present concerns as needing minor clarification.[^5]
+  - Accept some limitations to build credibility.[^6]
 - **Focus on undecided reviewers**, and expect scores to move only a little.[^6]
 - **Fix the paper too.** If a reviewer misunderstood, fix the writing that caused it, and make every promised change if accepted.[^5]
 

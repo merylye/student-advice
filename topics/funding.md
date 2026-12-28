@@ -31,16 +31,16 @@ topic: funding
 - **Show novelty, rigor, and self-critique.** Confirm the question is open, state a hypothesis and two or three independent aims, explain your methods and what each outcome would mean, and acknowledge limitations.[^2][^3]
 - **Write for a general science reader** who knows your field but not your subfield.[^4]
 - **Figures?**
-  - [URI](https://web.uri.edu/graduate-writing-center/tips-for-the-nsf-grfp-application/) advises one relevant figure because space is limited.
-  - [Liu](http://www.christineliuart.com/writing/2018/8/31/advice-for-applying-to-the-nsf-grfp) says use them only when they clearly help.
+  - Use one relevant figure, because space is limited.[^5]
+  - Use figures only when they clearly help.[^2]
 
 ## The personal statement
 
 - **Tell a story with evidence.** Use concrete examples instead of adjectives about yourself, organize around a theme, and avoid clichéd openings.[^2][^5]
 - **Don't undersell yourself.** Bold key results, awards, and contributions for busy reviewers, and use clear topic sentences.[^3][^2]
 - **How much research to include?** There's mixed advice.
-  - [URI](https://web.uri.edu/graduate-writing-center/tips-for-the-nsf-grfp-application/) says the personal statement should focus on you, with research mentioned to show qualifications.
-  - [Strouse](https://djstrouse.com/guide-to-applying-to-us-science-phd-programs-and-fellowships) and [Safavi](https://tsafavi.github.io/nsf-grfp.html) put more weight on research.
+  - Focus the personal statement on you, and mention research to show your qualifications.[^5]
+  - Put more weight on research.[^1][^3]
 
 ## Funding and finances
 
