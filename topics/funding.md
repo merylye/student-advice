@@ -2,7 +2,6 @@
 title: Fellowships and Grants
 topic: funding
 ---
-
 ## Why and when to apply
 
 - **Fellowships give you freedom.** Funding that follows you frees you from TA duties and grant-specific work, and widens your choice of thesis topic.[^1]
@@ -20,12 +19,6 @@ topic: funding
 - **Get feedback, and give it.** Review classmates' drafts and build up a lexicon of hedges you can cut from your own.
 - **Proofread carefully.**
 
-<div class="exercise" markdown="1">
-### Exercise: write your origin story
-
-Write a paragraph about what drives your interest in research: an experience, a question you couldn't stop thinking about, or a problem you saw up close. Use it to look past your current topic or method and consider problems and approaches you haven't thought of, and to find a project that combines your interests with your advisor's. It also becomes the core of a fellowship personal statement.
-</div>
-
 ## Using the review criteria (NSF GRFP)
 
 - **Read the program solicitation first.** Formatting errors can get an application rejected without review. Keep the instructions beside your draft as you edit.[^3][^2]
@@ -37,9 +30,8 @@ Write a paragraph about what drives your interest in research: an experience, a 
 - **Propose something concrete you know well**, feasible in about three years. Reviewers assess your knowledge and clarity, and you aren't bound to carry out the exact plan.[^1][^2][^4]
 - **Show novelty, rigor, and self-critique.** Confirm the question is open, state a hypothesis and two or three independent aims, explain your methods and what each outcome would mean, and acknowledge limitations.[^2][^3]
 - **Write for a general science reader** who knows your field but not your subfield.[^4]
-- **Figures?** There's mixed advice.
+- **Figures?**
   - [URI](https://web.uri.edu/graduate-writing-center/tips-for-the-nsf-grfp-application/) advises one relevant figure because space is limited.
-  - [Safavi](https://tsafavi.github.io/nsf-grfp.html) says "Don't be afraid to use figures."
   - [Liu](http://www.christineliuart.com/writing/2018/8/31/advice-for-applying-to-the-nsf-grfp) says use them only when they clearly help.
 
 ## The personal statement
@@ -56,17 +48,7 @@ Write a paragraph about what drives your interest in research: an experience, a 
 
 ### Stipends
 
-- **Compare stipends against cost of living.** [PhD Stipends](https://www.phdstipends.com) collects thousands of self-reported stipends by school and department. Pair it with the [MIT Living Wage Calculator](https://livingwage.mit.edu) for the city. A 2022 analysis that combined the two found MIT's stipends fell around the 80th percentile once adjusted for cost of living, so a higher stipend can buy less in an expensive city.[^6]
-- **Self-reported data is noisy.** Treat these numbers as a starting point, and confirm the current stipend, summer funding, and fees with the program and its students during visits.
-
-### Money
-
-David Andersen's [advice on finances for CS PhD students](https://da-data.blogspot.com/2016/09/finances-for-cs-phd-students.html) (from 2016, so check current limits and figures):
-
-- **Spend less than your stipend**, and save most of any internship pay.
-- **Consider a Roth IRA.** Grad school is usually your lowest tax bracket, so after-tax retirement savings are a good deal. Check whether your school offers a Roth 403(b).
-- **Invest simply.** Use low-cost index or target-date funds, and avoid day-trading, market timing, and stock picking.
-- **Plan for transition costs.** Keep savings for moving and deposits after graduation, think hard before buying a home, and pay down high-interest debt.
+- **Compare stipends against cost of living.** [PhD Stipends](https://www.phdstipends.com) collects thousands of self-reported stipends by school and department. Pair it with the [MIT Living Wage Calculator](https://livingwage.mit.edu) for the city. 
 
 ### Conference travel
 
