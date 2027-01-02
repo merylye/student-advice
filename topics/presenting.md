@@ -6,11 +6,11 @@ topic: presenting
 
 - **Use a short talk to make people want to read the paper.** Give context, motivation, and intuition instead of full detail.[^1][^2]
 - **Fit the talk to the audience.** A research-group talk, a conference talk, and an invited talk have different goals.[^2]
-- **Set up your central message early.** When it arrives late, it seems disconnected from everything before it.
+- **Set up your central message early.** When you don't get to it until later, it seems disconnected from everything before it.
 - **Be explicit about your novelty** and what past work misses.
-- **In a short talk, less is more.** Focus on the key takeaway and one research question, and cut what you don't have time to explain instead of using shorthand. Covering everything makes the audience miss what matters.
-- **Points connected in your head may not be connected for the audience.** Make links between examples, prior work, and your main point explicit, and bridge transitions between parts of the talk.
-- **One case study can beat several examples** whose comparison the audience never sees.
+- **In a short talk, less is more.** Focus on the key takeaway and one research question. Covering everything makes the audience miss what actually matters.
+- **Points connected in your head may not be connected for the audience.** Be obvious and explicit about connections between examples, prior work, and your main point. Bridge transitions between parts of the talk.
+- **One case study can beat several examples** for which the comparison is harder to grasp within the duration of a talk.
 - **Define jargon** and use concrete examples for abstract ideas.
 - **Anticipate questions** from people you haven't met, and build a model of how others think.
 
@@ -25,10 +25,10 @@ Things people notice when they first watch a recording of themselves:
 - A weak opening. How you walk on and say your first words sets your credibility.
 - Long, hedged answers in Q&A. Drop "I guess" and answer the question.
 
-From the talk guides:
+Advice from talk guides:
 
 - **Give practice talks to real listeners.**[^1][^2]
-- **Stay composed.** If you get flustered, take a drink and continue. Don't announce that you're running out of time.[^1][^2]
+- **Stay composed.** If you get flustered, take a beat and then continue. Don't announce that you're running out of time.[^1][^2]
 - **Repeat each question before answering it**, and say "I don't know" when you don't.[^2]
 
 ## Elevator pitches
