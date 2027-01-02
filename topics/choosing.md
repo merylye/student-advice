@@ -24,7 +24,7 @@ topic: choosing
 
 - **Should you email?** First, check if the professor's website specifically says not to email them. If it does, don't. Also, see if their website says whether they're taking students. If their website doesn't say either of these things, it doesn't hurt to send an email introducing yourself, putting yourself on their radar as someone applying to work with them, and asking if they're taking new students.
 - **If you write, make it short and specific.** Refer to their specific work, explain how your background connects, and never send mass or form emails. Don't ask a professor to predict your chances.[^5][^2]
-- **Write the email yourself.** Professors say AI-written emails are easy to spot. Many share the same structure, flatter the reader, and cite a paper the sender can't discuss, and they lower your chances of a reply. Your own writing, rough edges included, tells a professor more about you. If you use an LLM to help you understand a professor's work, make sure you can talk about everything in your email in an interview.[^13][^14][^15]
+- **Write the email yourself.** Professors say AI-written emails are easy to spot. They lower your chances of a reply. Your own writing tells a professor more about you. If you use an LLM to help you understand a professor's work, make sure you can talk about everything in your email in an interview.[^13][^14][^15]
 
 ## What committees look for
 
@@ -93,14 +93,14 @@ Check out [CS-SOP](https://cs-sop.org) for example statements.
 
 - **Availability.** "Are you taking students this year?" What affects that decision? Is the position funded? Do they think your interests match?[^9]
 - **Advising style.** How often do you meet, and what do meetings cover? Who supervises day-to-day work? What progress do they expect each semester? How do they decide to pivot a project?[^9][^31]
-- **Support.** What do they do when students struggle, and what have they done in the past? Kuznetsov's checklist adds "When have you given a letter of concern? Why?"[^30]
+- **Support.** What do they do when students struggle, and what have they done in the past? "When have you given a letter of concern?"[^30]
 - **Funding and obligations.** What grants do they have, what would you work on, what duties come with the funding, what happens if it runs out, and how do they view fellowships?[^29][^9]
 - **Plans and careers.** Any sabbaticals, moves, or retirement in the next several years? Do they support the career you want, including industry, internships, and conference travel?[^29][^31]
 - **How to ask.** Asking is legitimate. Be confident and respectful, keep the number of questions reasonable, and notice whether the advisor engages or seems put off.[^31]
 
 ### Talking to students
 
-- **Talk to current students most**, especially at visit days. Ask each of them how they work with the advisor and about the good and bad parts of the relationship, and use the same question list at every school.[^18][^10][^11]
+- **Talk to current students**, especially at visit days. Ask each of them how they work with the advisor and about the good and bad parts of the relationship, and use the same question list at every school.[^18][^10][^11]
 - **Talk to former students too, without the advisor present.** Former members can answer harder questions.[^31][^28]
 - **Ask about behaviors instead of labels.** "Is my advisor good?" or "Are they hands-on?" rarely separates advisors. Ask about feedback on writing, meeting cancellations, email response time, check-in frequency, and how the advisor acts on bad-news days.[^29][^7]
 - **Ask about pressure and duties:** how much the advisor shields students from funding pressure, and how much time goes to non-research work.[^29]
@@ -113,7 +113,6 @@ Check out [CS-SOP](https://cs-sop.org) for example statements.
 - **Warning signs:** advisors who don't credit students by name, put students in competition on the same project, dictate every step, sit on manuscripts, or expect extreme hours.[^28]
 - **Ask how women and minority students have fared** in the lab, and whether the advisor is aware of their own biases.[^31][^28]
 - **Ambition or balance?** 
-  - Neither style is better.[^29]
   - Favor advisors who expect a balanced life over 60-plus-hour weeks.[^28]
   - Decide whether you need an advisor who prioritizes well-being or progress.[^7]
 
