@@ -9,12 +9,12 @@ Jacob Wobbrock's [annotated CHI paper template](https://faculty.washington.edu/w
 - **Title.** Engaging without being cute.
 - **Titles.** A catchy title is fine as long as it isn't cute.[^1][^2]
 - **Abstract.** Describe the work, not the paper. Use at most one sentence of motivation, then what you did and what you found, with specific numbers, in one paragraph under 200 words.
-- **Introduction.** Five moves: the state of the world, the big "BUT" (a problem or opportunity), what you did, your key findings, and your one to three contributions. A gap in the literature is weak motivation on its own, and "more research is needed" should not be your main implication. "Over-claiming is a sure way to get your paper rejected."
+- **Introduction.** Five points: the state of the world, the big "BUT" (a problem or opportunity), what you did, your key findings, and your one to three contributions. A gap in the literature is weak motivation on its own, and "more research is needed" should not be your main implication. "Over-claiming is a sure way to get your paper rejected."
 - **Related work.** Who did relevant work, what they found, and how your work differs. Group prior work by theme so it teaches the reader, and differentiate on question, method, technology, or result instead of claiming superiority.
 - **Design of the thing you built.** A replicable account of the system's goals, principles, tradeoffs, design process, and limitations, with figures placed right after the text that refers to them.
 - **Method.** Enough detail to meet your field's norms. For lab experiments: participants, apparatus, procedure, and design and analysis. For qualitative field studies: participants (with thick description and how you gained access), theory, procedures, and analysis.
 - **Results.** Report findings in an organized way and save interpretation for the discussion. Organize lab results by dependent variable and field results by emergent theme, and "tell a story with data."
-- **Discussion.** What the results mean, what surprised you, whether you met the introduction's promises, and what did or did not work, with an optional limitations paragraph.
+- **Discussion.** What the results mean, what surprised you, whether you met the introduction's promises, and what did or did not work, and an optional limitations paragraph.
 - **Future work and conclusion.** One or two big-picture next steps instead of a to-do list, then confirm you delivered what the introduction claimed.
 
 ## Literature reviews and selling your ideas
